@@ -316,6 +316,10 @@ h1.name{
 
 /* ============ 能力 ============ */
 .skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:36px 64px;margin-top:52px;}
+.skill-item{border-top:1px solid var(--line);padding:20px 0;display:flex;gap:24px;align-items:baseline;flex-wrap:wrap;}
+.skill-item b{font-size:15.5px;font-weight:600;min-width:180px;}
+.skill-item span{flex:1;min-width:220px;font-size:14.5px;color:var(--ink-2);line-height:1.65;}
+@media(max-width:820px){.skill-item{flex-direction:column;gap:6px;}.skills-grid{gap:0;}}
 @media(max-width:820px){.skills-grid{grid-template-columns:1fr;gap:28px;}}
 .skill-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;}
 .skill-top span{font-size:14.5px;font-weight:500;}
@@ -434,8 +438,8 @@ footer .top:hover{color:var(--accent);}
           把流量做成可复利的盘子。
         </p>
         <p class="hero-desc" data-page-node-id="tXVa8mWAkZYaYuGuCgYKlw">
-          七年数字娱乐与私域增长一线经验。做过 H5 电玩城、小程序矩阵、娃娃机产品，
-          也把一套 AI 内容流水线从 0 跑到 1.9 万用户。擅长在合规边界内，
+          数字娱乐与私域增长一线操盘，做过 H5 电玩城、小程序矩阵、娃娃机产品，
+          也把一套 AI 内容流水线跑到 1.9 万用户。擅长在合规边界内，
           把「用户想玩」和「生意能赚」这两件事对齐。
         </p>
         <div class="hero-cta" data-page-node-id="T3jhIqhqFpLIr6VGlrkw8D">
@@ -458,9 +462,9 @@ footer .top:hover{color:var(--accent);}
     </div>
 
     <div class="stats reveal" data-page-node-id="JkZz70h8dtDAQID95LLcqc">
-      <div class="stat" data-page-node-id="9CFAGQLMSefV73waDZDaQ1"><b data-page-node-id="PmJwecx1okiFCm78PoqByF">7<i data-page-node-id="mMxLjdAamYnxkWfGr7v9D8">年</i></b><span data-page-node-id="KNUfXiaHwwh8iDrozJrV6d">数字娱乐一线</span></div>
-      <div class="stat" data-page-node-id="0mFsAOX4Dc12VL7D4UdlbH"><b data-page-node-id="LTDAIkjRu1nE69WDP6JZmM">19,000<i data-page-node-id="UuPCuFuSYmNOuPc6XF49Ts">+</i></b><span data-page-node-id="7PkNPqrH4zhneqFV3hLuZs">累计用户</span></div>
-      <div class="stat" data-page-node-id="XUYX19SAje5i1hMRRgE5LM"><b data-page-node-id="HoaGcD9HLUfuF5BPLUM4GG">¥81<i data-page-node-id="PHskrLgXeEaVdlVYUXoQ9A">万</i></b><span data-page-node-id="Px9g1dBwlsDdKE2UrYnS3d">项目流水</span></div>
+      <div class="stat" data-page-node-id="9CFAGQLMSefV73waDZDaQ1"><b data-page-node-id="PmJwecx1okiFCm78PoqByF">3<i data-page-node-id="mMxLjdAamYnxkWfGr7v9D8">条</i></b><span data-page-node-id="KNUfXiaHwwh8iDrozJrV6d">自建产品线</span></div>
+      <div class="stat" data-page-node-id="0mFsAOX4Dc12VL7D4UdlbH"><b data-page-node-id="LTDAIkjRu1nE69WDP6JZmM">1.9<i data-page-node-id="UuPCuFuSYmNOuPc6XF49Ts">万</i></b><span data-page-node-id="7PkNPqrH4zhneqFV3hLuZs">AI 项目用户</span></div>
+      <div class="stat" data-page-node-id="XUYX19SAje5i1hMRRgE5LM"><b data-page-node-id="HoaGcD9HLUfuF5BPLUM4GG">¥81<i data-page-node-id="PHskrLgXeEaVdlVYUXoQ9A">万</i></b><span data-page-node-id="Px9g1dBwlsDdKE2UrYnS3d">AI 项目流水</span></div>
       <div class="stat" data-page-node-id="rL6AG5my0BkG5tfUlcDrzO"><b data-page-node-id="AxXfFC7cd0qKf9ZfQ87vNC">8<i data-page-node-id="pblVIdQoZDEUTagGv8BEaI">大区域</i></b><span data-page-node-id="GjKB2822bgoIFa2AGQwMoy">市场覆盖</span></div>
     </div>
   </div>
@@ -482,7 +486,7 @@ footer .top:hover{color:var(--accent);}
           把体验和合规放在第一位，靠复购和口碑把盘子滚起来。
         </p>
         <p data-page-node-id="OCB8hvJzzEHBF4fsHLSdD5">
-          2023 年之后我把重心往 AI 上搬。不是追热点，是因为内容生产成本真的被砸下来了。
+          近几年我把重心往 AI 上搬。不是追热点，是因为内容生产成本真的被砸下来了。
           我用 AI 流水线跑副业知识内容，做到 1.9 万用户、81 万流水；
           也把 yt-dlp、内容生成器、AI 日报仪表盘这些工具封装成可复用的工作流，
           一个人干过去一个团队的活。
@@ -574,7 +578,7 @@ footer .top:hover{color:var(--accent);}
             <div class="metric" data-page-node-id="1WgfSDsHVBUIVqt0nYtn9m"><b data-page-node-id="IOX3gk3vmccJZvDsvgqOcD">8 大区域</b><span data-page-node-id="lAHQ8599mxWV7rFBOyZpWM">核心市场</span></div>
             <div class="metric" data-page-node-id="Kr2hUSjiebS0U70ozDGtQj"><b data-page-node-id="COGYTj5zU1g6OMVN7u8did">6 渠道</b><span data-page-node-id="b1BH3dspy3ry5uBpdnaU29">内容分发</span></div>
             <div class="metric" data-page-node-id="wZGYTJFIICicE5Px3UHzv3"><b data-page-node-id="6tZ1abtlKMb3lZG1UpoOyB">26-50</b><span data-page-node-id="4LZPNwc1dxs786Jzyz5LMU">核心年龄层</span></div>
-            <div class="metric" data-page-node-id="pTy02W845uRo5Stg0CM2Jb"><b data-page-node-id="nq7U4Wmcv2pjVz15ic1znC">0 违规</b><span data-page-node-id="CB0I5nKhLZzPdizeD9uYgn">绿色合规运营</span></div>
+            <div class="metric" data-page-node-id="pTy02W845uRo5Stg0CM2Jb"><b data-page-node-id="nq7U4Wmcv2pjVz15ic1znC">纯绿色</b><span data-page-node-id="CB0I5nKhLZzPdizeD9uYgn">产品定位</span></div>
           </div>
         </div>
       </article>
@@ -595,12 +599,8 @@ footer .top:hover{color:var(--accent);}
         </div>
         <div class="card-body" data-page-node-id="siEIZBa0BxvSIxFneQoBcj">
           <h3 data-page-node-id="Dn9TLFEm1V4Vjvz2o8z6Da">七度攻略小程序</h3>
-          <p data-page-node-id="FvJLgwlkTooq2JqeNAdaQC">面向游戏玩家的内容工具型小程序，聚合攻略、玩法与活动信息，承接搜索与社群流量，为矩阵内其他产品导流。</p>
-          <div class="stack" data-page-node-id="rN8CAQqNWExbenFLO9WI6C"><i data-page-node-id="FqstlF7VKMGmodEf78oj1X">微信小程序</i><i data-page-node-id="6cYSP4n1M3uzSB6JzJx05v">内容聚合</i><i data-page-node-id="EMFwjPftKvo9xAzjSmd2yH">搜索承接</i></div>
-          <div class="metrics" data-page-node-id="9AJc8eszmZcEA1XDgYkpry">
-            <div class="metric" data-page-node-id="RvbBJDGwCKa0qnkMzJVLte"><b data-page-node-id="MhV84b3ylETDL94WML32f3">矩阵位</b><span data-page-node-id="iM6BI3jcfK2Kjpv8saL4V1">流量入口</span></div>
-            <div class="metric" data-page-node-id="9U3Q5FgAx8HCeag31DOAw3"><b data-page-node-id="hISgq5ATqWwijXFxlk3miV">内容型</b><span data-page-node-id="68SCTEQbkmAt6xjYanAD1q">产品定位</span></div>
-          </div>
+          <p data-page-node-id="FvJLgwlkTooq2JqeNAdaQC">七度矩阵下的微信小程序产品，围绕游戏攻略与玩法内容做聚合，承担矩阵内的内容入口角色。</p>
+          <div class="stack" data-page-node-id="rN8CAQqNWExbenFLO9WI6C"><i data-page-node-id="FqstlF7VKMGmodEf78oj1X">微信小程序</i><i data-page-node-id="6cYSP4n1M3uzSB6JzJx05v">内容聚合</i><i data-page-node-id="EMFwjPftKvo9xAzjSmd2yH">七度矩阵</i></div>
         </div>
       </article>
 
@@ -617,12 +617,8 @@ footer .top:hover{color:var(--accent);}
         </div>
         <div class="card-body" data-page-node-id="UtuTszCX4VDvlVezD142zd">
           <h3 data-page-node-id="LvYcAm5TI3cjs571xVhDst">七度推推</h3>
-          <p data-page-node-id="d8adPwFU4hInIcfZd9Hoh2">推广分发侧的工具产品，服务内容分发与渠道转化环节，配合短视频平台投放节奏做流量承接与转化追踪。</p>
-          <div class="stack" data-page-node-id="YnPDAz2j24EQrAfYIBvYwO"><i data-page-node-id="SyVx6cRsaGzAy3pjkXw3l4">分发工具</i><i data-page-node-id="anYSML2qnUbDc91Tj7nMAL">渠道转化</i><i data-page-node-id="WXY7TKVOd7rTFvKwEwSzeb">短视频</i></div>
-          <div class="metrics" data-page-node-id="Xo952KZ6tImfOrENNKbq0n">
-            <div class="metric" data-page-node-id="ylJsz4Dng9zvBSutjBWlhE"><b data-page-node-id="zyfmbe16HAkYCQdgvq8TFy">工具化</b><span data-page-node-id="yyMSF7pUftLavjMcd1titE">分发效率</span></div>
-            <div class="metric" data-page-node-id="h4ooRZBRXXVMj3v8W6OAzo"><b data-page-node-id="XygoKpNFEgERucCJVO0Ttu">可追踪</b><span data-page-node-id="fnEaSW5vfrKABA2W2GmWeu">转化数据</span></div>
-          </div>
+          <p data-page-node-id="d8adPwFU4hInIcfZd9Hoh2">七度矩阵下的推广分发工具，服务于内容分发与渠道转化环节。</p>
+          <div class="stack" data-page-node-id="YnPDAz2j24EQrAfYIBvYwO"><i data-page-node-id="SyVx6cRsaGzAy3pjkXw3l4">分发工具</i><i data-page-node-id="anYSML2qnUbDc91Tj7nMAL">渠道转化</i><i data-page-node-id="WXY7TKVOd7rTFvKwEwSzeb">七度矩阵</i></div>
         </div>
       </article>
 
@@ -721,7 +717,6 @@ footer .top:hover{color:var(--accent);}
             <div class="metric" data-page-node-id="MOKDA9oCTWxBWP2PbEv9en"><b data-page-node-id="sUWxruT3cyGzsLBV0H5u53">1.9 万</b><span data-page-node-id="5nlAX2vzvNgVR5JtlB4XTV">累计用户</span></div>
             <div class="metric" data-page-node-id="w7QIwEUPnWIbUT8UYPNC9E"><b data-page-node-id="svuM2wCOCMmH3P68FzuFzk">¥81 万</b><span data-page-node-id="GYQmSB2HRJQXqIeW9Q4sAA">项目流水</span></div>
             <div class="metric" data-page-node-id="XTBmvjCvOrTs8tOP5dJA1D"><b data-page-node-id="sU5IaM91JMp0jfwIBO7XGo">¥20 万+</b><span data-page-node-id="eV5JATygnckxih7CTBZBDs">净利润</span></div>
-            <div class="metric" data-page-node-id="88VHmDXM5a8xFR3gr1dHRZ"><b data-page-node-id="FHml8sefiANeFFtCedhLWH">~25%</b><span data-page-node-id="WMur8eNWZ7YhjCPpe8tLGZ">净利率</span></div>
           </div>
         </div>
       </article>
@@ -741,37 +736,37 @@ footer .top:hover{color:var(--accent);}
 
     <div class="tl" data-page-node-id="UXWnjuWwsk3GJpRaML2Vyk">
       <div class="tl-item reveal" data-page-node-id="qDWQMcDbwLI8DIgMUm2hhS">
-        <span class="tl-year" data-page-node-id="ZHOjJ76aVzAF0F8meFUu6k">2019 — 2020</span>
+        <span class="tl-year" data-page-node-id="ZHOjJ76aVzAF0F8meFUu6k">STAGE 01</span>
         <h3 data-page-node-id="EMI9Dqi2mw2GUcFxOadzLB">切入数字娱乐赛道</h3>
         <span class="org" data-page-node-id="UtMvxdVczuw1leU8eLMJwu">渠道投放与流量变现</span>
         <p data-page-node-id="lCs5MufcB6Ce95jtMxiNgO">从短视频渠道投放起步，摸清数字娱乐类目的用户画像与转化路径，完成对行业链路的原始积累。</p>
       </div>
       <div class="tl-item reveal" data-page-node-id="KJViJBd0GNvayVt37Cj2H8">
-        <span class="tl-year" data-page-node-id="TRLJvoArqTg9LRBHV4Dkck">2021</span>
+        <span class="tl-year" data-page-node-id="TRLJvoArqTg9LRBHV4Dkck">STAGE 02</span>
         <h3 data-page-node-id="IEUASjBe3OghdzV4La5Wrq">九号电玩城上线</h3>
         <span class="org" data-page-node-id="DStE4gxgwI7O2lXAX3xYgl">昱燊网络科技 · 创始人</span>
         <p data-page-node-id="qZ41a5eh5or7neHKUnvivW">确立「纯绿色」定位，搭建推币机 / 街机 / 娃娃机产品矩阵，自建 H5 与小程序端，完成八大核心区域的渠道铺设。</p>
       </div>
       <div class="tl-item reveal" data-page-node-id="jOxwYLcIOp8mzaemjnhveS">
-        <span class="tl-year" data-page-node-id="5gkTOZahCQDU2MIZ1GyYGX">2022</span>
+        <span class="tl-year" data-page-node-id="5gkTOZahCQDU2MIZ1GyYGX">STAGE 03</span>
         <h3 data-page-node-id="YNJl2y6yhXv7szdO17XNJP">七度矩阵成型</h3>
         <span class="org" data-page-node-id="Z2wkY3HeyKx3RKdB7YN1fc">产品矩阵扩张</span>
         <p data-page-node-id="cycRv72wEdBpxqTx1oMywL">推出七度攻略小程序与七度推推，形成「内容获客 → 工具承接 → 主站转化」的三角结构，降低单一渠道依赖。</p>
       </div>
       <div class="tl-item reveal" data-page-node-id="fWqTD0Nxsh6XfZL9kcTKLN">
-        <span class="tl-year" data-page-node-id="Zxro2dClZtiCbKp0IjE44w">2023</span>
+        <span class="tl-year" data-page-node-id="Zxro2dClZtiCbKp0IjE44w">STAGE 04</span>
         <h3 data-page-node-id="eHCblQkpWahtOnMLmToCI5">AI 转型与副业跑通</h3>
         <span class="org" data-page-node-id="HY9ZksUhFcJtJ6vIvnGpR0">AI 知识赋能项目</span>
         <p data-page-node-id="rHBltpyRIXECPai9BHMoDa">把 AI 引入内容生产全流程，跑出 1.9 万用户 / 81 万流水 / 20 万+ 净利的副业盘子，验证 AI 提效的商业可行性。</p>
       </div>
       <div class="tl-item reveal" data-page-node-id="L7DB16Oen5QefUmhOWP2ge">
-        <span class="tl-year" data-page-node-id="JZXr7eSJ99IrzDbSqAuKHP">2024 — 2025</span>
+        <span class="tl-year" data-page-node-id="JZXr7eSJ99IrzDbSqAuKHP">STAGE 05</span>
         <h3 data-page-node-id="FaOXKtpkPwtzl9kX5A396p">微信生态深耕 + 工具链沉淀</h3>
         <span class="org" data-page-node-id="5WoG5GZ96D8cHRHY8T97Ed">公众号矩阵 / 小程序 / 自动化</span>
         <p data-page-node-id="Tzdyuz4zqWeWku7WN1ZoJn">重建公众号矩阵，串联视频号、私域与社群；同步把 yt-dlp、内容生成器、AI 日报仪表盘封装为可复用工具链。</p>
       </div>
       <div class="tl-item reveal" data-page-node-id="VDGbgf8ODCc52Vpt2cBjPl">
-        <span class="tl-year" data-page-node-id="FKTKoTO9sVpooDGH9E5dCq">2026 — 至今</span>
+        <span class="tl-year" data-page-node-id="FKTKoTO9sVpooDGH9E5dCq">NOW</span>
         <h3 data-page-node-id="KlknZzaYSmCcMiJVfpyxFr">娃娃机产品迭代 + GEO 布局</h3>
         <span class="org" data-page-node-id="lwxWOgT8YL3vPbky0sh9F6">进行中</span>
         <p data-page-node-id="FyQEvKrCzOg2Jd655OlwVn">推进小程序娃娃机的服务端与资源加载优化；研究 GEO（生成式引擎优化），提前卡位 AI 搜索时代的品牌内容分发。</p>
@@ -790,30 +785,12 @@ footer .top:hover{color:var(--accent);}
     </div>
 
     <div class="skills-grid" data-page-node-id="s8vUZYX68MyuEiBRKZppt9">
-      <div class="reveal" data-page-node-id="4cEhgjWGqoqtAO0K19rxi6">
-        <div class="skill-top" data-page-node-id="IxwMSjCq7zgDAHRMTBQNBR"><span data-page-node-id="s88UrBzS6tRwCeY4l971YE">数字娱乐品牌运营</span><em data-page-node-id="AHIbcx6ZZ95ZSgY5FMI71U">95%</em></div>
-        <div class="bar" data-page-node-id="tOwWMG0PDPER9YxRNQyuDq"><i data-w="95" data-page-node-id="fFTpeh1zYkoN0eCb2TSCJS"></i></div>
-      </div>
-      <div class="reveal" data-page-node-id="boSztqApfHt9K1zAZYkFw3">
-        <div class="skill-top" data-page-node-id="QvlWmTjgy24nFcHpwU2A4r"><span data-page-node-id="nTbKMcIXSGKjQVdtGYVWFF">微信生态增长</span><em data-page-node-id="ZJmKClNT7NnRxwUKbEKTDo">90%</em></div>
-        <div class="bar" data-page-node-id="hMQZbt922vEVpP6NBBAdCA"><i data-w="90" data-page-node-id="EH16QSGOl1nFx1fUGbOJ4i"></i></div>
-      </div>
-      <div class="reveal" data-page-node-id="YLzFYvPcN4bWPiwLkg7BvN">
-        <div class="skill-top" data-page-node-id="NHtOoZ5iM9Eg2SSxNDGiBI"><span data-page-node-id="L8HYTmouG59NvvkAMKxAW2">私域 / 社群转化</span><em data-page-node-id="b5NZrFYM2XLFNlAvPgmJVe">88%</em></div>
-        <div class="bar" data-page-node-id="loB7uzL677lYWwjO9EjFoA"><i data-w="88" data-page-node-id="nDLXro4UGUS4xRlOciT6Mo"></i></div>
-      </div>
-      <div class="reveal" data-page-node-id="bbEvJgGgb039xAXdquFPXG">
-        <div class="skill-top" data-page-node-id="nI9xSYUjL9vHDKH5eQIkRn"><span data-page-node-id="rRRtRAuWGw8XciwgusFVOD">小程序 &amp; H5 产品</span><em data-page-node-id="C93YrAZHHp6gF5TqNP00tY">80%</em></div>
-        <div class="bar" data-page-node-id="qSt4Z6j2v4OF0Pg1H4PXJ7"><i data-w="80" data-page-node-id="ozanzYPaCtYINr75LoP791"></i></div>
-      </div>
-      <div class="reveal" data-page-node-id="VkDhAl70ev7KPh2AN3BxGM">
-        <div class="skill-top" data-page-node-id="BB68BgtDDKlxMohHyRD7N0"><span data-page-node-id="PPPhmEb5h1yolykjxSqRPl">AI 工具链 / 自动化</span><em data-page-node-id="0x5GAdB9UsIpwNWi6WUrcD">85%</em></div>
-        <div class="bar" data-page-node-id="VAwbPkiLUo2xRqX7tcPBh2"><i data-w="85" data-page-node-id="WhRf6rffgWDZjI0eAhadiC"></i></div>
-      </div>
-      <div class="reveal" data-page-node-id="oQdfrLN8ADquGFnK7BtKu9">
-        <div class="skill-top" data-page-node-id="BOXrhoETY0M7SY5onqH57P"><span data-page-node-id="UUYDXslrHMjaZhdRpqxtw6">内容矩阵与投放</span><em data-page-node-id="uwJnFldWCKkFAXQ1GRCB50">82%</em></div>
-        <div class="bar" data-page-node-id="Sgl0nV741D9Axenl17BbSx"><i data-w="82" data-page-node-id="qWpACZaOHTCNc3JvQ96AB7"></i></div>
-      </div>
+      <div class="skill-item reveal" data-page-node-id="4cEhgjWGqoqtAO0K19rxi6"><b>数字娱乐品牌运营</b><span>推币机 / 街机 / 娃娃机三条线，从选型、调参到投放全链路自建</span></div>
+      <div class="skill-item reveal" data-page-node-id="boSztqApfHt9K1zAZYkFw3"><b>微信生态增长</b><span>公众号 / 视频号 / 私域 / 社群联动，矩阵化内容分发</span></div>
+      <div class="skill-item reveal" data-page-node-id="YLzFYvPcN4bWPiwLkg7BvN"><b>私域 / 社群转化</b><span>内容获客 → 私域沉淀 → 付费转化的链路搭建与 SOP</span></div>
+      <div class="skill-item reveal" data-page-node-id="bbEvJgGgb039xAXdquFPXG"><b>小程序 &amp; H5 产品</b><span>从玩法设计到服务端部署、CDN 与资源加载优化</span></div>
+      <div class="skill-item reveal" data-page-node-id="VkDhAl70ev7KPh2AN3BxGM"><b>AI 工具链 / 自动化</b><span>内容生成、抓取与日报仪表盘封装，把重复劳动压成工作流</span></div>
+      <div class="skill-item reveal" data-page-node-id="oQdfrLN8ADquGFnK7BtKu9"><b>内容矩阵与投放</b><span>抖音 / 小红书 / 视频号 / 快手 / B 站 / 闲鱼多渠道分发</span></div>
     </div>
 
     <div class="tools reveal" data-page-node-id="lwBtMle49OyYMDmmDUGWXF">
@@ -849,6 +826,7 @@ footer .top:hover{color:var(--accent);}
 <footer data-page-node-id="zEjtxJFWcWeW7HXMNtw8af">
   <div class="wrap" data-page-node-id="erOilSwZHik42EkfeOD2C2">
     <p data-page-node-id="0Vev6FEAzbTPEI7HQgRx2n">© 2026 墨渊 · 昱燊网络科技 &nbsp;|&nbsp; 本页为个人作品集，数据截至 2026 年 9 月</p>
+    <p style="margin-top:8px;font-size:12px">数据均来自自有项目后台口径，未经第三方审计；经历按阶段呈现，具体年份可按需提供。</p>
     <a href="#top" class="top" data-page-node-id="wEqFLcM2QGiRJpbWWqfEQC">回到顶部 ↑</a>
   </div>
 </footer>
