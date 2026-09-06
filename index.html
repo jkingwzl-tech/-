@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-page-node-id="YI8aHpj5YGEeECXiyUW0bK">
+<head data-page-node-id="uO6HZJp7q9woZWCWLFONFq">
+<meta charset="UTF-8" data-page-node-id="3J39nG8qgf6GEDA471G3rI">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" data-page-node-id="lHeA5pmFinPx9pzSF7TD48">
+<title>墨渊 · 数字娱乐品牌操盘手 | Portfolio</title>
+<meta name="description" content="墨渊的作品集与简历：数字娱乐品牌运营、微信生态增长、小程序产品与 AI 工具链。" data-page-node-id="vB6ceG0RSYeZ3grAFvyfUG">
+
+<!-- TODO(墨渊核对): 以下为待替换/核实项
+  1. 时间线年份（2021 / 2022 / 2023 / 2025）为占位，需按真实时间修订
+  2. 「7 年」从业年限为占位
+  3. 项目 2/3（七度攻略、七度推推）的描述为推测，需补充真实定位与数据
+  4. 如需英文版，可另存一份 en 版本
+-->
+
+<style>
+/* ============ 设计令牌 ============ */
+:root{
+  --bg:        #FAF9F7;
+  --bg-soft:   #F3F1EC;
+  --surface:   #FFFFFF;
+  --ink:       #15171B;
+  --ink-2:     #5A6069;
+  --ink-3:     #8D929B;
+  --line:      #E4E0D8;
+  --line-2:    #D6D1C7;
+  --accent:    #A67C48;
+  --accent-2:  #C9A063;
+  --accent-bg: #F3EADC;
+  --shadow-sm: 0 1px 2px rgba(21,23,27,.04), 0 4px 16px rgba(21,23,27,.04);
+  --shadow-md: 0 2px 4px rgba(21,23,27,.04), 0 12px 32px rgba(21,23,27,.07);
+  --shadow-lg: 0 24px 64px rgba(21,23,27,.10);
+  --radius:    14px;
+  --radius-lg: 20px;
+  --maxw:      1160px;
+  --serif:     "Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,"Times New Roman",serif;
+  --sans:      -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --mono:      "SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  --ease:      cubic-bezier(.22,.61,.36,1);
+}
+html[data-theme="dark"]{
+  --bg:        #0E0F12;
+  --bg-soft:   #16181D;
+  --surface:   #171A1F;
+  --ink:       #F2EFE9;
+  --ink-2:     #A8ADB6;
+  --ink-3:     #73787F;
+  --line:      #262A31;
+  --line-2:    #32373F;
+  --accent:    #D0A76B;
+  --accent-2:  #E3C48F;
+  --accent-bg: #241E14;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.3), 0 4px 16px rgba(0,0,0,.25);
+  --shadow-md: 0 2px 4px rgba(0,0,0,.3), 0 12px 32px rgba(0,0,0,.35);
+  --shadow-lg: 0 24px 64px rgba(0,0,0,.5);
+}
+
+/* ============ 基础 ============ */
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  transition:background .4s var(--ease),color .4s var(--ease);
+  overflow-x:hidden;
+}
+img,svg{display:block;max-width:100%;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;}
+::selection{background:var(--accent);color:#fff;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+.section{padding:104px 0;}
+@media(max-width:720px){
+  .section{padding:72px 0;}
+  .wrap{padding:0 20px;}
+}
+
+/* 章节标题 */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--accent);font-weight:600;margin-bottom:18px;
+}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--accent);}
+.h2{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(30px,4.6vw,46px);line-height:1.22;
+  letter-spacing:-.01em;margin:0 0 16px;
+}
+.lead{color:var(--ink-2);font-size:17px;max-width:56ch;margin:0;}
+
+/* ============ 滚动进度 + 导航 ============ */
+#progress{
+  position:fixed;top:0;left:0;height:2px;width:0;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));
+  z-index:200;transition:width .1s linear;
+}
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:150;
+  padding:18px 0;transition:all .35s var(--ease);
+}
+.nav.stuck{
+  padding:10px 0;background:color-mix(in srgb,var(--bg) 82%,transparent);
+  backdrop-filter:saturate(1.6) blur(14px);
+  -webkit-backdrop-filter:saturate(1.6) blur(14px);
+  border-bottom:1px solid var(--line);
+}
+@supports not (background: color-mix(in srgb, red 50%, blue)){
+  .nav.stuck{background:var(--bg);}
+}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:20px;}
+.brand{
+  font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:.02em;
+  display:flex;align-items:center;gap:10px;
+}
+.brand .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);}
+.nav ul{display:flex;gap:34px;list-style:none;margin:0;padding:0;}
+.nav ul a{
+  font-size:14px;color:var(--ink-2);position:relative;padding:4px 0;
+  transition:color .25s var(--ease);
+}
+.nav ul a::after{
+  content:"";position:absolute;left:0;bottom:0;height:1px;width:0;
+  background:var(--accent);transition:width .3s var(--ease);
+}
+.nav ul a:hover,.nav ul a.active{color:var(--ink);}
+.nav ul a:hover::after,.nav ul a.active::after{width:100%;}
+.nav-right{display:flex;align-items:center;gap:12px;}
+.icon-btn{
+  width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
+  border:1px solid var(--line);color:var(--ink-2);
+  transition:all .25s var(--ease);
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px);}
+.burger{display:none;}
+@media(max-width:900px){
+  .nav ul{display:none;}
+  .burger{display:grid;}
+}
+/* 移动菜单 */
+.sheet{
+  position:fixed;inset:0;z-index:140;background:var(--bg);
+  display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;
+  opacity:0;pointer-events:none;transition:opacity .3s var(--ease);
+}
+.sheet.open{opacity:1;pointer-events:auto;}
+.sheet a{
+  font-family:var(--serif);font-size:30px;padding:10px 24px;color:var(--ink);
+}
+.sheet a:hover{color:var(--accent);}
+
+/* ============ Hero ============ */
+.hero{padding:160px 0 88px;position:relative;overflow:hidden;}
+.hero::before{
+  content:"";position:absolute;top:-30%;right:-10%;width:640px;height:640px;border-radius:50%;
+  background:radial-gradient(circle,var(--accent-bg) 0%,transparent 66%);
+  opacity:.85;pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.35fr .95fr;gap:64px;align-items:center;
+  position:relative;
+}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:44px;}.hero{padding:120px 0 64px;}}
+
+.badge{
+  display:inline-flex;align-items:center;gap:9px;padding:7px 15px;border-radius:999px;
+  border:1px solid var(--line-2);background:var(--surface);
+  font-size:13px;color:var(--ink-2);margin-bottom:26px;box-shadow:var(--shadow-sm);
+}
+.pulse{width:7px;height:7px;border-radius:50%;background:#3FA36B;position:relative;}
+.pulse::after{
+  content:"";position:absolute;inset:-4px;border-radius:50%;
+  border:1px solid #3FA36B;opacity:.5;animation:pulse 2.2s infinite;
+}
+@keyframes pulse{0%{transform:scale(.7);opacity:.7}100%{transform:scale(1.5);opacity:0}}
+
+h1.name{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(52px,10.5vw,104px);line-height:.98;letter-spacing:-.03em;
+  margin:0 0 6px;
+}
+.name-en{
+  font-size:13px;letter-spacing:.36em;text-transform:uppercase;
+  color:var(--ink-3);margin-bottom:26px;
+}
+.hero-role{
+  font-family:var(--serif);font-size:clamp(19px,2.6vw,25px);line-height:1.5;
+  margin:0 0 20px;color:var(--ink);
+}
+.hero-role em{font-style:normal;color:var(--accent);}
+.hero-desc{color:var(--ink-2);font-size:16.5px;max-width:50ch;margin:0 0 34px;}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;padding:13px 26px;border-radius:999px;
+  font-size:14.5px;font-weight:500;transition:all .3s var(--ease);border:1px solid transparent;
+}
+.btn-primary{background:var(--ink);color:var(--bg);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);}
+.btn-ghost{border-color:var(--line-2);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px);}
+
+/* 头像卡 */
+.portrait{
+  position:relative;aspect-ratio:4/5;border-radius:var(--radius-lg);
+  background:linear-gradient(150deg,var(--bg-soft),var(--accent-bg));
+  border:1px solid var(--line);display:grid;place-items:center;overflow:hidden;
+  box-shadow:var(--shadow-md);
+}
+.portrait .glyph{
+  font-family:var(--serif);font-size:clamp(90px,16vw,150px);color:var(--accent);
+  opacity:.9;line-height:1;user-select:none;
+}
+.portrait .grid-lines{position:absolute;inset:0;opacity:.5;}
+.portrait .meta{
+  position:absolute;left:16px;right:16px;bottom:16px;
+  display:flex;justify-content:space-between;align-items:flex-end;
+  font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);
+}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+  background:var(--line);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;margin-top:76px;
+}
+@media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr);margin-top:52px;}}
+.stat{background:var(--surface);padding:26px 22px;}
+.stat b{
+  display:block;font-family:var(--serif);font-size:clamp(26px,3.6vw,36px);
+  font-weight:600;letter-spacing:-.02em;line-height:1.1;
+}
+.stat b i{font-style:normal;font-size:.55em;color:var(--accent);margin-left:2px;}
+.stat span{display:block;font-size:12.5px;color:var(--ink-3);margin-top:7px;letter-spacing:.04em;}
+
+/* ============ 关于 ============ */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr;gap:40px;}}
+.about-body p{color:var(--ink-2);margin:0 0 18px;}
+.about-body p strong{color:var(--ink);font-weight:600;}
+.pillars{display:grid;gap:14px;}
+.pillar{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px;display:flex;gap:18px;align-items:flex-start;
+  transition:all .3s var(--ease);
+}
+.pillar:hover{border-color:var(--line-2);transform:translateX(4px);box-shadow:var(--shadow-sm);}
+.pillar .num{
+  font-family:var(--mono);font-size:12px;color:var(--accent);
+  padding-top:4px;min-width:28px;
+}
+.pillar h4{margin:0 0 6px;font-size:15.5px;font-weight:600;}
+.pillar p{margin:0;font-size:14.5px;color:var(--ink-2);line-height:1.65;}
+
+/* ============ 作品 ============ */
+.work-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;}
+.work-grid{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:52px;
+}
+@media(max-width:860px){.work-grid{grid-template-columns:1fr;gap:22px;}}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .4s var(--ease);
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--line-2);}
+.thumb{
+  aspect-ratio:16/10;position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--c1),var(--c2));
+  border-bottom:1px solid var(--line);
+}
+.thumb svg{position:absolute;inset:0;width:100%;height:100%;}
+.thumb .tag{
+  position:absolute;top:14px;left:14px;padding:5px 12px;border-radius:999px;
+  background:rgba(255,255,255,.9);backdrop-filter:blur(6px);
+  font-size:11px;font-weight:600;letter-spacing:.08em;color:#15171B;text-transform:uppercase;
+}
+.card-body{padding:26px 26px 28px;display:flex;flex-direction:column;flex:1;}
+.card-body h3{
+  font-family:var(--serif);font-size:21px;font-weight:600;margin:0 0 10px;letter-spacing:-.01em;
+}
+.card-body p{margin:0 0 18px;color:var(--ink-2);font-size:14.5px;line-height:1.7;flex:1;}
+.metrics{display:flex;gap:22px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--line);}
+.metric b{display:block;font-family:var(--serif);font-size:19px;color:var(--accent);line-height:1.2;}
+.metric span{font-size:11.5px;color:var(--ink-3);letter-spacing:.05em;}
+.stack{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px;}
+.stack i{
+  font-style:normal;font-size:11.5px;padding:4px 10px;border-radius:6px;
+  background:var(--bg-soft);color:var(--ink-2);border:1px solid var(--line);
+}
+.card.featured{grid-column:1 / -1;}
+.card.featured .thumb{aspect-ratio:21/9;}
+@media(max-width:860px){.card.featured .thumb{aspect-ratio:16/10;}}
+
+/* ============ 时间线 ============ */
+.tl{position:relative;margin-top:56px;padding-left:34px;}
+.tl::before{
+  content:"";position:absolute;left:7px;top:8px;bottom:8px;width:1px;background:var(--line-2);
+}
+.tl-item{position:relative;padding-bottom:42px;}
+.tl-item:last-child{padding-bottom:0;}
+.tl-item::before{
+  content:"";position:absolute;left:-34px;top:7px;width:15px;height:15px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--line-2);transition:all .3s var(--ease);
+}
+.tl-item:hover::before{border-color:var(--accent);background:var(--accent);}
+.tl-year{
+  font-family:var(--mono);font-size:12px;color:var(--accent);
+  letter-spacing:.1em;margin-bottom:7px;display:block;
+}
+.tl-item h3{margin:0 0 6px;font-size:17.5px;font-weight:600;}
+.tl-item .org{font-size:13.5px;color:var(--ink-3);margin-bottom:10px;display:block;}
+.tl-item p{margin:0;color:var(--ink-2);font-size:14.5px;max-width:62ch;}
+
+/* ============ 能力 ============ */
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:36px 64px;margin-top:52px;}
+@media(max-width:820px){.skills-grid{grid-template-columns:1fr;gap:28px;}}
+.skill-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;}
+.skill-top span{font-size:14.5px;font-weight:500;}
+.skill-top em{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--ink-3);}
+.bar{height:3px;background:var(--line);border-radius:2px;overflow:hidden;}
+.bar i{
+  display:block;height:100%;width:0;border-radius:2px;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));
+  transition:width 1.2s var(--ease);
+}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:46px;}
+.tools i{
+  font-style:normal;font-size:13px;padding:8px 16px;border-radius:999px;
+  border:1px solid var(--line-2);color:var(--ink-2);transition:all .25s var(--ease);
+}
+.tools i:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-bg);}
+
+/* ============ 联系 ============ */
+.contact{
+  background:var(--bg-soft);border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px;}
+@media(max-width:820px){.contact-grid{grid-template-columns:1fr;}}
+.c-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;display:flex;flex-direction:column;gap:6px;transition:all .3s var(--ease);
+}
+.c-card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:var(--shadow-sm);}
+.c-card small{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);}
+.c-card b{font-size:15.5px;font-weight:600;word-break:break-all;}
+
+/* ============ 页脚 ============ */
+footer{padding:44px 0;text-align:center;}
+footer p{margin:0;font-size:13px;color:var(--ink-3);}
+footer .top{margin-top:16px;font-size:13px;color:var(--ink-2);}
+footer .top:hover{color:var(--accent);}
+
+/* ============ 动效 ============ */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease);}
+.reveal.in{opacity:1;transform:none;}
+
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  .reveal{opacity:1;transform:none;}
+  html{scroll-behavior:auto;}
+}
+
+/* ============ 打印 ============ */
+@media print{
+  .nav,#progress,.sheet,.hero-cta,.btn,.icon-btn,.top{display:none!important;}
+  body{background:#fff;color:#000;font-size:11pt;}
+  .section{padding:20px 0;page-break-inside:avoid;}
+  .card,.pillar,.c-card{box-shadow:none;border:1px solid #ddd;break-inside:avoid;}
+  .hero{padding:0 0 20px;}
+  .hero::before{display:none;}
+  a::after{content:" (" attr(href) ")";font-size:8pt;color:#666;}
+}
+</style>
+</head>
+<body data-page-node-id="mnEON4V3Etvcp2lgoYwM7q">
+
+<div id="progress" data-page-node-id="FR56WaTj3RNFREIgSrpuh8"></div>
+
+<!-- ================= 导航 ================= -->
+<nav class="nav" id="nav" data-page-node-id="BHsFnBezN4FUcCTAqIgSGA">
+  <div class="wrap nav-in" data-page-node-id="7VQ1QxjxbAP0geHxYDkr9V">
+    <a href="#top" class="brand" data-page-node-id="5snWd3bVH2gmUP42CcdVgz"><span class="dot" data-page-node-id="lv0MDnlMOg6AuNuIQTIPZX"></span>墨渊</a>
+    <ul data-page-node-id="9HGFh8BqPFdhMfkHAPyHCu">
+      <li data-page-node-id="ETR0qBpXNXzBcBOjhoWOSm"><a href="#about" data-link data-page-node-id="oXRYqXOCnkxzWLKPiswVXN">关于</a></li>
+      <li data-page-node-id="c1jClj1X3aa1DsalRsg2Sf"><a href="#work" data-link data-page-node-id="RhtuZEa5EwQ4FmXTWcGQCX">作品</a></li>
+      <li data-page-node-id="LCnNIdmXsaWxAiRPO8dtqP"><a href="#path" data-link data-page-node-id="5DYOdk0Tu7M6Q7D1MAkTky">经历</a></li>
+      <li data-page-node-id="YCa2erXfU1dcZOER7EQ5KM"><a href="#skills" data-link data-page-node-id="TCjNZOZCyQvkG6yklVAEl8">能力</a></li>
+      <li data-page-node-id="NQeSFr48jsIPXG3UhA8obN"><a href="#contact" data-link data-page-node-id="F4tFGZeiFSyH0tfdlV7nHu">联系</a></li>
+    </ul>
+    <div class="nav-right" data-page-node-id="RM9q3ydzXunNmYVDaA9r8F">
+      <button class="icon-btn" id="themeBtn" aria-label="切换主题" title="切换深浅色" data-page-node-id="eeRfzOwJTD25DkM46dlhue">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" data-page-node-id="55HJMcDqJi529puq6mgcjx">
+          <g id="icoSun" data-page-node-id="cJfmab7YOBSyyC1uOSsDdn"><circle cx="12" cy="12" r="4.2" data-page-node-id="Z2q2kZpuhBFlfuo7wL2spS"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" data-page-node-id="hm0Zn8WIKZrJUGCzPaxCL4"/></g>
+          <g id="icoMoon" style="display:none" data-page-node-id="tN5EljIchv75ARmSdZMB4W"><path d="M20.5 14.6A8.5 8.5 0 1 1 9.4 3.5a6.6 6.6 0 0 0 11.1 11.1z" data-page-node-id="w4p7IoKCBHKoky8GKKmWCP"/></g>
+        </svg>
+      </button>
+      <button class="icon-btn" id="printBtn" aria-label="打印简历" title="打印 / 导出 PDF" data-page-node-id="WwmK1ettwReKQJiClyTe9z">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" data-page-node-id="uujBG60j3fEYLJNd4itRHL">
+          <path d="M6 9V3h12v6M6 18H4v-6h16v6h-2M8 14h8v7H8z" data-page-node-id="ABfINZ0ZZnHchkWOXFKuCx"/>
+        </svg>
+      </button>
+      <button class="icon-btn burger" id="burger" aria-label="菜单" data-page-node-id="e2Xvg4VM5CLV5PzEOs68Ey">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" data-page-node-id="KCBZ9q240RtjfBxRjtAScr">
+          <path d="M4 7h16M4 12h16M4 17h16" data-page-node-id="rsxEncYnGSjmCWuufjYmlW"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="sheet" id="sheet" data-page-node-id="a5WmlnS33Qch9EXPZTSW5m">
+  <a href="#about" data-link data-page-node-id="sOz1mUx06gUAX4nlfCannq">关于</a>
+  <a href="#work" data-link data-page-node-id="6CXtyiXR1ctFBlHz9UZYCf">作品</a>
+  <a href="#path" data-link data-page-node-id="GQJerwUDS3vqDlHzE4giIy">经历</a>
+  <a href="#skills" data-link data-page-node-id="HccQYFTnmBQq5jX0IZQwmF">能力</a>
+  <a href="#contact" data-link data-page-node-id="Hm3clmmAbAhvNbVetofI6h">联系</a>
+</div>
+
+<!-- ================= Hero ================= -->
+<header class="hero" id="top" data-page-node-id="Grw010dgWQRKdarX7A3Fuo">
+  <div class="wrap" data-page-node-id="j735WZSsH7njTZ1BdMAd8m">
+    <div class="hero-grid" data-page-node-id="l4l5DhgxTogkxNh3rLsNfy">
+      <div class="reveal" data-page-node-id="vGxvDrBMaCepV0t3i7AYTG">
+        <div class="badge" data-page-node-id="ry6jd8D7YcQxtFIEWHNKB8"><span class="pulse" data-page-node-id="AnZ2L8EDomDFygFCEBQ6Mr"></span>湖南 · 株洲 &nbsp;/&nbsp; 昱燊网络科技创始人</div>
+        <h1 class="name" data-page-node-id="TNBGHAL2ZN6rcYDgDlybih">墨渊</h1>
+        <div class="name-en" data-page-node-id="Uyxg1igSRPjaJZJhzNBtCu">Moyuan &nbsp;·&nbsp; Digital Entertainment Operator</div>
+        <p class="hero-role" data-page-node-id="aWQfsMRSz5l3rUjZQTQgzn">
+          数字娱乐品牌操盘手。<br data-page-node-id="ZCKqzM9xJ4k2I7YsJ7g6sf">
+          从 <em data-page-node-id="4cIRDFRYZO1TgGbKHZKPaO">街机推币</em> 到 <em data-page-node-id="LoHwOkthDsAwCfRxq7t6Dp">AI 工具链</em>，<br data-page-node-id="bserUdvBUkmxEJD17GHp3w">
+          把流量做成可复利的盘子。
+        </p>
+        <p class="hero-desc" data-page-node-id="tXVa8mWAkZYaYuGuCgYKlw">
+          七年数字娱乐与私域增长一线经验。做过 H5 电玩城、小程序矩阵、娃娃机产品，
+          也把一套 AI 内容流水线从 0 跑到 1.9 万用户。擅长在合规边界内，
+          把「用户想玩」和「生意能赚」这两件事对齐。
+        </p>
+        <div class="hero-cta" data-page-node-id="T3jhIqhqFpLIr6VGlrkw8D">
+          <a href="#work" class="btn btn-primary" data-page-node-id="hZpI0Fn0jYhMFMkuP50px2">
+            查看作品
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-page-node-id="2mrKEe0Pl68R4PJwimJ7g2"><path d="M5 12h14M13 6l6 6-6 6" data-page-node-id="BCSLQcKRuHbNH856aQQBBX"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost" data-page-node-id="ldqZtGZYdzGNqqEVdAdCIq">联系我</a>
+        </div>
+      </div>
+
+      <div class="portrait reveal" data-page-node-id="zFwbe1LjFAxqZTwSywQOqp">
+        <svg class="grid-lines" viewBox="0 0 400 500" fill="none" stroke="currentColor" stroke-width=".5" opacity=".22" data-page-node-id="DbMErC8Wv4pJltox8p7sds">
+          <path d="M0 100h400M0 200h400M0 300h400M0 400h400M100 0v500M200 0v500M300 0v500" data-page-node-id="vYLcrDY6Q5Go4Gq9N4BSHU"/>
+          <circle cx="200" cy="250" r="120" data-page-node-id="Z5q3FcNy7M1xzhMYVm46Gz"/><circle cx="200" cy="250" r="170" data-page-node-id="s7XqB0MAnbSFtHSyX7PTrq"/>
+        </svg>
+        <div class="glyph" data-page-node-id="sDBjPAkw0PUTD1VieB1Qke">墨</div>
+        <div class="meta" data-page-node-id="3ZjZJthFKfQBaUDkNyERW9"><span data-page-node-id="837yBCEiN3LbHnQCIoi429">Portfolio</span><span data-page-node-id="83HRhSGdEHzjD4PaTiuaZn">2026</span></div>
+      </div>
+    </div>
+
+    <div class="stats reveal" data-page-node-id="JkZz70h8dtDAQID95LLcqc">
+      <div class="stat" data-page-node-id="9CFAGQLMSefV73waDZDaQ1"><b data-page-node-id="PmJwecx1okiFCm78PoqByF">7<i data-page-node-id="mMxLjdAamYnxkWfGr7v9D8">年</i></b><span data-page-node-id="KNUfXiaHwwh8iDrozJrV6d">数字娱乐一线</span></div>
+      <div class="stat" data-page-node-id="0mFsAOX4Dc12VL7D4UdlbH"><b data-page-node-id="LTDAIkjRu1nE69WDP6JZmM">19,000<i data-page-node-id="UuPCuFuSYmNOuPc6XF49Ts">+</i></b><span data-page-node-id="7PkNPqrH4zhneqFV3hLuZs">累计用户</span></div>
+      <div class="stat" data-page-node-id="XUYX19SAje5i1hMRRgE5LM"><b data-page-node-id="HoaGcD9HLUfuF5BPLUM4GG">¥81<i data-page-node-id="PHskrLgXeEaVdlVYUXoQ9A">万</i></b><span data-page-node-id="Px9g1dBwlsDdKE2UrYnS3d">项目流水</span></div>
+      <div class="stat" data-page-node-id="rL6AG5my0BkG5tfUlcDrzO"><b data-page-node-id="AxXfFC7cd0qKf9ZfQ87vNC">8<i data-page-node-id="pblVIdQoZDEUTagGv8BEaI">大区域</i></b><span data-page-node-id="GjKB2822bgoIFa2AGQwMoy">市场覆盖</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= 关于 ================= -->
+<section class="section" id="about" data-page-node-id="G1qWoCkugBeWJE3CE9Kcgb">
+  <div class="wrap" data-page-node-id="XRO2x5BvOSMeNHqwK4YLeH">
+    <div class="reveal" data-page-node-id="UIbuZ0xOGEdrcVT9l3XjXn">
+      <div class="eyebrow" data-page-node-id="CEa6IuS6GIptwDpIHqCQiO">About</div>
+      <h2 class="h2" data-page-node-id="Zb9MY1ZpLpS1qsjw464cOq">把一件事做到能自己转起来</h2>
+    </div>
+    <div class="about-grid" style="margin-top:48px" data-page-node-id="vQePVrsWFhNhdCG9N5p1ZM">
+      <div class="about-body reveal" data-page-node-id="MjZVyPBjJ1VkbpnCAGLVpI">
+        <p data-page-node-id="2WLEgimAciNCIkYWL5q4p4">我是 <strong data-page-node-id="G8TfBSpkvwe45ZiMTWX7NO">墨渊</strong>，昱燊网络科技创始人，base 湖南株洲。</p>
+        <p data-page-node-id="DaVEbvxEzpGKKfQ09swbXA">
+          我的工作方法可以概括成一句话：<strong data-page-node-id="blmBKIvSwPgfxTDJscY6w8">先找到一群真的愿意付钱的人，再为他们把产品做到足够好用</strong>。
+          九号电玩城是这样跑起来的——不做灰色地带，做纯绿色的推币机、街机、娃娃机，
+          把体验和合规放在第一位，靠复购和口碑把盘子滚起来。
+        </p>
+        <p data-page-node-id="OCB8hvJzzEHBF4fsHLSdD5">
+          2023 年之后我把重心往 AI 上搬。不是追热点，是因为内容生产成本真的被砸下来了。
+          我用 AI 流水线跑副业知识内容，做到 1.9 万用户、81 万流水；
+          也把 yt-dlp、内容生成器、AI 日报仪表盘这些工具封装成可复用的工作流，
+          一个人干过去一个团队的活。
+        </p>
+        <p data-page-node-id="4ywp0MjE9sngdQmVHHZ4qS">
+          目前在重建公众号矩阵，把微信生态（公众号 / 视频号 / 私域 / 社群）这条线重新捋顺，
+          同时继续推进小程序娃娃机的产品迭代。
+        </p>
+      </div>
+      <div class="pillars" data-page-node-id="2spDT8RZ7gQ4FGwOIyY5Jr">
+        <div class="pillar reveal" data-page-node-id="4bmsaUmvNcFIbgny37x4YZ">
+          <div class="num" data-page-node-id="UGaYEBgoFTYU6o32BcsPOt">01</div>
+          <div data-page-node-id="HBFlkRsRhfOlyPIKgYSy0L"><h4 data-page-node-id="iMHS2e9dIsk4JxpXdE65d7">用户视角优先</h4><p data-page-node-id="mQlWZCvfjlhFTacCqGYF1m">先搞清楚 26-50 岁男性用户为什么留下来，再谈增长技巧。</p></div>
+        </div>
+        <div class="pillar reveal" data-page-node-id="a6AtByQnEScxkKX3vMID5w">
+          <div class="num" data-page-node-id="346mvm77MMzrvFqUZUGEcI">02</div>
+          <div data-page-node-id="L1m4gTcaF1kppgJK7NI6nh"><h4 data-page-node-id="dXpp4WfVv1Xx3aTI9X9Kf5">合规是底线</h4><p data-page-node-id="6a5IDELBS0MJggImMWwwg3">数字娱乐这条线，能长期做的生意才叫生意。不碰灰产，不赌政策。</p></div>
+        </div>
+        <div class="pillar reveal" data-page-node-id="iGkgp2eBW6SJHHY3EVGn0O">
+          <div class="num" data-page-node-id="3B6pHjZa6FXzm3AvwxEaFt">03</div>
+          <div data-page-node-id="gh8590GpkHTfokSW9E2cX7"><h4 data-page-node-id="zzgTItTZGwkQ2uv21H711W">工具化思维</h4><p data-page-node-id="IIQocuPJo79tNuTTHgGVIL">重复三次的事就写成工具。AI 不是噱头，是把边际成本压到零。</p></div>
+        </div>
+        <div class="pillar reveal" data-page-node-id="VwPOyyNAHwE1BzwOdBDlMQ">
+          <div class="num" data-page-node-id="6ArERElv8VR32yIqKpU0zw">04</div>
+          <div data-page-node-id="cGXGNWie9F8tKRwtP8o3o9"><h4 data-page-node-id="K1TBfKgIG1xo1CLXQwDooC">数据说话</h4><p data-page-node-id="WzHglWz6nFiHoaUSLimiVh">不看曝光看留存，不看粉丝看付费。所有决策落到可追踪的数字上。</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 作品 ================= -->
+<section class="section" id="work" style="padding-top:0" data-page-node-id="JP4gPIF8EW6TRYzms2nZwx">
+  <div class="wrap" data-page-node-id="WBcwjJMEiQtaWa8ewVnFGz">
+    <div class="work-head reveal" data-page-node-id="Fv8uWNMm2kmTtmzbUG7fT2">
+      <div data-page-node-id="ru1ifDjH0yzN5m3NlktQyR">
+        <div class="eyebrow" data-page-node-id="rltwQGCm9byfil09t3gynx">Selected Work</div>
+        <h2 class="h2" data-page-node-id="9iYgKCnJqV422DAlVA6au7">做过的东西</h2>
+        <p class="lead" data-page-node-id="7krJ5IVHxg8NtQcHGkRFKD">从 0 到 1 的产品，和从 1 到 100 的盘子。</p>
+      </div>
+    </div>
+
+    <div class="work-grid" data-page-node-id="uP3rOPXHyRF0i5Ro0TsOIS">
+
+      <!-- 主打项目 -->
+      <article class="card featured reveal" data-page-node-id="BWKzlkikzKRU5ZpWanoGtN">
+        <div class="thumb" style="--c1:#F6EEDF;--c2:#E6D3B4" data-page-node-id="Aa32CnxpluaYUSXICWwkWO">
+          <svg viewBox="0 0 840 360" fill="none" data-page-node-id="nil9LFxbLN8uNfcBPDIZXQ">
+            <g stroke="#A67C48" stroke-width="1.1" opacity=".55" data-page-node-id="CkPg32QXmFZMMFjoAj5o9N">
+              <circle cx="420" cy="180" r="52" data-page-node-id="RD9Rnk5PAVyCMuqJw0HUmb"/><circle cx="420" cy="180" r="84" data-page-node-id="I8AlHn5UuzloELJPcUx2js"/>
+              <circle cx="420" cy="180" r="116" data-page-node-id="rzvrDbQaWirpDHBoKuyjKm"/><circle cx="420" cy="180" r="148" data-page-node-id="MYzODezp4OkE0RI92ur2h2"/>
+            </g>
+            <g fill="#A67C48" data-page-node-id="yVZpomaG4SDCpXjzlKF8XK">
+              <circle cx="420" cy="180" r="15" opacity=".9" data-page-node-id="tbnFTo0lT4Hq2zM5ovkqCY"/>
+              <circle cx="420" cy="96" r="8" opacity=".7" data-page-node-id="RwlGU1KD4Acd8X27PlNcOA"/>
+              <circle cx="504" cy="180" r="8" opacity=".7" data-page-node-id="NWIU1iga1JrFiMBnjMIEP9"/>
+              <circle cx="420" cy="264" r="8" opacity=".7" data-page-node-id="bKn6fqy2ll8ZczXErvKHRg"/>
+              <circle cx="336" cy="180" r="8" opacity=".7" data-page-node-id="BeIYbp3RT1VHvoH6wwgFIU"/>
+              <circle cx="480" cy="120" r="5" opacity=".5" data-page-node-id="eFIv25FVlVZTEwBCdzXDjV"/>
+              <circle cx="360" cy="120" r="5" opacity=".5" data-page-node-id="PiehetqeOYipSGOIVW4gVe"/>
+              <circle cx="480" cy="240" r="5" opacity=".5" data-page-node-id="N8o8i8T2Ew5UpP8dgWpdvW"/>
+              <circle cx="360" cy="240" r="5" opacity=".5" data-page-node-id="gESgPG28O9qteQA8GseQEs"/>
+            </g>
+            <g fill="#15171B" opacity=".22" data-page-node-id="S5z3NuBNqex9RPFQx3DZBH">
+              <rect x="150" y="140" width="34" height="34" rx="7" data-page-node-id="7n84oAjhSZBLG9uekT5czb"/>
+              <rect x="196" y="140" width="34" height="34" rx="7" data-page-node-id="uAWNB4WwXvjjVw3FfFmM0s"/>
+              <rect x="150" y="186" width="34" height="34" rx="7" data-page-node-id="6aikAXZO8eRBAkjCxSx1B7"/>
+              <rect x="196" y="186" width="34" height="34" rx="7" data-page-node-id="DvOWgvNAzFLJiFuAh2T5Wi"/>
+              <rect x="610" y="140" width="34" height="34" rx="7" data-page-node-id="vI1E9TpIuzcYTSu7bhXZSj"/>
+              <rect x="656" y="140" width="34" height="34" rx="7" data-page-node-id="GlYWZUEQLCvs9wxNvbE8BE"/>
+              <rect x="610" y="186" width="34" height="34" rx="7" data-page-node-id="oHk8abe0Xg3ps2pD3cSmXG"/>
+              <rect x="656" y="186" width="34" height="34" rx="7" data-page-node-id="PsvfhzVObI4VVyLzRaD7ka"/>
+            </g>
+          </svg>
+          <span class="tag" data-page-node-id="6eEJSqGTTSI3hro6jQYtm9">Flagship</span>
+        </div>
+        <div class="card-body" data-page-node-id="PTAxCmKyTi976dMfi85r1F">
+          <h3 data-page-node-id="G4Bw422DVsmz67LdyzoDGz">九号电玩城</h3>
+          <p data-page-node-id="UB6YAzBuhGjuzCtzjl0v4z">
+            纯绿色 H5 / 小程序数字娱乐平台，覆盖推币机、街机、娃娃机三条产品线。
+            从产品选型、玩法调参到投放渠道全链路自建，目标人群锁定 26-50 岁男性，
+            深耕东北、河南、河北、安徽、深圳、四川、贵州、云南八大区域，
+            抖音 / 小红书 / 视频号 / 快手 / B 站 / 闲鱼多渠道分发。
+          </p>
+          <div class="stack" data-page-node-id="IrAeNLUxCEQgbQBOeBA410">
+            <i data-page-node-id="eAlT6NVLzRNH3yypwNTAR7">H5 / 小程序</i><i data-page-node-id="RgjNwmRNa6v9LY5sBvGlQM">推币机</i><i data-page-node-id="7BSfPgIQWiEM7R1sRMo4tg">街机</i><i data-page-node-id="4jlbjnVrqPUKV4LfvApIyu">娃娃机</i><i data-page-node-id="2x9rH5gSkPXMOlFK9gcLJs">多渠道投放</i><i data-page-node-id="cGSJi2wzOHpxGD32oDLnLU">私域沉淀</i>
+          </div>
+          <div class="metrics" data-page-node-id="eLS0N97bzKdGlKCRSpcnYh">
+            <div class="metric" data-page-node-id="1WgfSDsHVBUIVqt0nYtn9m"><b data-page-node-id="IOX3gk3vmccJZvDsvgqOcD">8 大区域</b><span data-page-node-id="lAHQ8599mxWV7rFBOyZpWM">核心市场</span></div>
+            <div class="metric" data-page-node-id="Kr2hUSjiebS0U70ozDGtQj"><b data-page-node-id="COGYTj5zU1g6OMVN7u8did">6 渠道</b><span data-page-node-id="b1BH3dspy3ry5uBpdnaU29">内容分发</span></div>
+            <div class="metric" data-page-node-id="wZGYTJFIICicE5Px3UHzv3"><b data-page-node-id="6tZ1abtlKMb3lZG1UpoOyB">26-50</b><span data-page-node-id="4LZPNwc1dxs786Jzyz5LMU">核心年龄层</span></div>
+            <div class="metric" data-page-node-id="pTy02W845uRo5Stg0CM2Jb"><b data-page-node-id="nq7U4Wmcv2pjVz15ic1znC">0 违规</b><span data-page-node-id="CB0I5nKhLZzPdizeD9uYgn">绿色合规运营</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 项目 2 -->
+      <article class="card reveal" data-page-node-id="LClPeMhm77IAFAx9S9v1uJ">
+        <div class="thumb" style="--c1:#E7EDF2;--c2:#CFDCE8" data-page-node-id="wyworPAZCumK2MS4KI4Ng5">
+          <svg viewBox="0 0 400 250" fill="none" data-page-node-id="DPaWjE7GbicBGocXBz6xXn">
+            <g stroke="#3F5A73" stroke-width="1.2" opacity=".6" data-page-node-id="lKKdpiGfLJ7kw3gLSJHZov">
+              <rect x="96" y="60" width="150" height="130" rx="10" data-page-node-id="eV56c1iH7IO74S9EXHCYQL"/>
+              <rect x="120" y="48" width="150" height="130" rx="10" data-page-node-id="hhbnOWkjAQFCfQGkcI5QBI"/>
+              <path d="M120 78h96M120 98h96M120 118h70" data-page-node-id="JQWetqEJ3kH2gLhfG6BnUa"/>
+            </g>
+            <circle cx="300" cy="86" r="20" fill="#3F5A73" opacity=".2" data-page-node-id="PmMX6zAiyhUDTELbqUi6Aa"/>
+            <path d="M292 86l6 6 12-13" stroke="#3F5A73" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-page-node-id="FcoPfIkRNwG8CUy8U8FBGW"/>
+          </svg>
+          <span class="tag" data-page-node-id="p7FQUf7F8N11FXsCL7MHKA">Mini Program</span>
+        </div>
+        <div class="card-body" data-page-node-id="siEIZBa0BxvSIxFneQoBcj">
+          <h3 data-page-node-id="Dn9TLFEm1V4Vjvz2o8z6Da">七度攻略小程序</h3>
+          <p data-page-node-id="FvJLgwlkTooq2JqeNAdaQC">面向游戏玩家的内容工具型小程序，聚合攻略、玩法与活动信息，承接搜索与社群流量，为矩阵内其他产品导流。</p>
+          <div class="stack" data-page-node-id="rN8CAQqNWExbenFLO9WI6C"><i data-page-node-id="FqstlF7VKMGmodEf78oj1X">微信小程序</i><i data-page-node-id="6cYSP4n1M3uzSB6JzJx05v">内容聚合</i><i data-page-node-id="EMFwjPftKvo9xAzjSmd2yH">搜索承接</i></div>
+          <div class="metrics" data-page-node-id="9AJc8eszmZcEA1XDgYkpry">
+            <div class="metric" data-page-node-id="RvbBJDGwCKa0qnkMzJVLte"><b data-page-node-id="MhV84b3ylETDL94WML32f3">矩阵位</b><span data-page-node-id="iM6BI3jcfK2Kjpv8saL4V1">流量入口</span></div>
+            <div class="metric" data-page-node-id="9U3Q5FgAx8HCeag31DOAw3"><b data-page-node-id="hISgq5ATqWwijXFxlk3miV">内容型</b><span data-page-node-id="68SCTEQbkmAt6xjYanAD1q">产品定位</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 项目 3 -->
+      <article class="card reveal" data-page-node-id="wtD6mwiSk0sPMu5xxD9QDY">
+        <div class="thumb" style="--c1:#EAF0E9;--c2:#D2E0CF" data-page-node-id="Ag359VmDxGnQRKuR1HflyS">
+          <svg viewBox="0 0 400 250" fill="none" data-page-node-id="QzD3QCOD2hDg4k9HI8C6lu">
+            <path d="M60 180 L120 150 L170 162 L230 106 L290 122 L340 66" stroke="#3E6B45" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" data-page-node-id="aCrmPZTZtxxYg0AdDVSu1x"/>
+            <path d="M340 66 l-14 2 M340 66 l-2 14" stroke="#3E6B45" stroke-width="2.2" stroke-linecap="round" data-page-node-id="9PuOMf11lcn1qy56qo5WfS"/>
+            <g fill="#3E6B45" opacity=".16" data-page-node-id="xaGE0DQ5L0CNybBfPVE2LX"><rect x="60" y="190" width="280" height="30" rx="6" data-page-node-id="47j2TEIc7ZPDkaZKlqEVRy"/></g>
+            <circle cx="230" cy="106" r="6" fill="#3E6B45" data-page-node-id="hutoEpfL821Of3ZToCwAQq"/>
+          </svg>
+          <span class="tag" data-page-node-id="CNZ05cOlQDI1NNH96Fho8M">Growth</span>
+        </div>
+        <div class="card-body" data-page-node-id="UtuTszCX4VDvlVezD142zd">
+          <h3 data-page-node-id="LvYcAm5TI3cjs571xVhDst">七度推推</h3>
+          <p data-page-node-id="d8adPwFU4hInIcfZd9Hoh2">推广分发侧的工具产品，服务内容分发与渠道转化环节，配合短视频平台投放节奏做流量承接与转化追踪。</p>
+          <div class="stack" data-page-node-id="YnPDAz2j24EQrAfYIBvYwO"><i data-page-node-id="SyVx6cRsaGzAy3pjkXw3l4">分发工具</i><i data-page-node-id="anYSML2qnUbDc91Tj7nMAL">渠道转化</i><i data-page-node-id="WXY7TKVOd7rTFvKwEwSzeb">短视频</i></div>
+          <div class="metrics" data-page-node-id="Xo952KZ6tImfOrENNKbq0n">
+            <div class="metric" data-page-node-id="ylJsz4Dng9zvBSutjBWlhE"><b data-page-node-id="zyfmbe16HAkYCQdgvq8TFy">工具化</b><span data-page-node-id="yyMSF7pUftLavjMcd1titE">分发效率</span></div>
+            <div class="metric" data-page-node-id="h4ooRZBRXXVMj3v8W6OAzo"><b data-page-node-id="XygoKpNFEgERucCJVO0Ttu">可追踪</b><span data-page-node-id="fnEaSW5vfrKABA2W2GmWeu">转化数据</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 项目 4 -->
+      <article class="card reveal" data-page-node-id="tuELVWrph4LrBuxXB9FLDj">
+        <div class="thumb" style="--c1:#F0EAF3;--c2:#DFD2E8" data-page-node-id="kEVCvggocNTiuemw9TsUim">
+          <svg viewBox="0 0 400 250" fill="none" data-page-node-id="K7KYf6k6qpiL71H494R9Hq">
+            <g stroke="#6B4F86" stroke-width="1.4" opacity=".65" data-page-node-id="uChVi0QeSwJDY6hm6j80xs">
+              <path d="M200 46 v58 M170 104 h60 M170 104 l-16 40 M230 104 l16 40 M200 46 h-52 a26 26 0 0 1 52 0 M200 46 h52 a26 26 0 0 0-52 0" data-page-node-id="4UnWKnkDZYusQBimdriyCl"/>
+            </g>
+            <g fill="#6B4F86" opacity=".22" data-page-node-id="FKWExkZWgurIlA8rYwLL7F">
+              <rect x="96" y="164" width="34" height="34" rx="6" data-page-node-id="bsuGGKjPO20p1eytANSsrD"/>
+              <rect x="140" y="164" width="34" height="34" rx="6" data-page-node-id="vaenptrFpUIPpBiUa9NgsP"/>
+              <rect x="184" y="164" width="34" height="34" rx="6" data-page-node-id="KnpPOhBDN25zsl2V6levpR"/>
+              <rect x="228" y="164" width="34" height="34" rx="6" data-page-node-id="7QwLmoyxVweDBeZG1In8FH"/>
+              <rect x="272" y="164" width="34" height="34" rx="6" data-page-node-id="ivts25LrGRLqKfnWxmocfB"/>
+            </g>
+            <path d="M60 216 h280" stroke="#6B4F86" stroke-width="1.4" opacity=".4" data-page-node-id="xs3Or9aG6UYavsImAdBbig"/>
+          </svg>
+          <span class="tag" data-page-node-id="pwz2pAlF4HwPqrn8DLw5jj">Product</span>
+        </div>
+        <div class="card-body" data-page-node-id="7VubfyAOTbE4UCgeNLzqNB">
+          <h3 data-page-node-id="bAfRbkuVGKQ5qilA0q2zDX">微信小程序娃娃机</h3>
+          <p data-page-node-id="oaZdjmgVw2dHRl8oLjYJAZ">
+            线上抓娃娃小程序，自建后端部署于腾讯云轻量服务器，图片资源走 CDN 分发
+            （119 张 / 约 55MB），完成从玩法设计、服务端配置到资源加载优化的完整闭环。
+          </p>
+          <div class="stack" data-page-node-id="c3n7x0XBR9ndB8crzEuajF"><i data-page-node-id="9mMZ976H33kSwJjPwMnTGU">小程序</i><i data-page-node-id="FziH9tKOFURCxycMONrTSP">腾讯云</i><i data-page-node-id="t4npqs4ym8UnkXsiuM5Qf2">CDN</i><i data-page-node-id="hqGY5qXSbPODVBBBOM3BUm">资源优化</i></div>
+          <div class="metrics" data-page-node-id="wW6HhO3PitfD8xnZUT2DBx">
+            <div class="metric" data-page-node-id="nE8LVImXyWbI7PQiYJHhQB"><b data-page-node-id="Hvm9ZgDc7JR8fbpz0EVwp0">119</b><span data-page-node-id="3qiSa41qARYib60NdypX5R">图片资源</span></div>
+            <div class="metric" data-page-node-id="R9eRmiXgZfOKX9JLCSKC5n"><b data-page-node-id="Y6iRwreBTGKgjF7sJSHFlA">~55MB</b><span data-page-node-id="KzlQb9jzNwnFdNFj11E6Em">资源体积</span></div>
+            <div class="metric" data-page-node-id="NBVv577nBKG42rGh6lThIA"><b data-page-node-id="bpqozrf2EPsnGnbRIeZIcQ">CDN</b><span data-page-node-id="w6FcTFHGB5BzVhtdkB6TiL">加载方案</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 项目 5 -->
+      <article class="card reveal" data-page-node-id="ha98KuOKpeAy0VEoChwiii">
+        <div class="thumb" style="--c1:#FBEFE6;--c2:#F3DAC4" data-page-node-id="D8drE1sLMcUSocnjkFvpHo">
+          <svg viewBox="0 0 400 250" fill="none" data-page-node-id="M10Co9A2DxfTNi4rjtEdYx">
+            <g fill="#C1763A" opacity=".55" data-page-node-id="S9jN3bOTvfUlwcbgP5NZSY">
+              <rect x="70" y="150" width="30" height="60" rx="4" data-page-node-id="3zmdunLZPn6sXrJgQCF6zK"/>
+              <rect x="118" y="118" width="30" height="92" rx="4" data-page-node-id="4XwDphj8JHDf4HdwWA6v1w"/>
+              <rect x="166" y="138" width="30" height="72" rx="4" data-page-node-id="3Z1yLsPv8p7bFL7irx84Zp"/>
+              <rect x="214" y="88" width="30" height="122" rx="4" data-page-node-id="C124u6Z6efqQwmD9aaglZ0"/>
+              <rect x="262" y="112" width="30" height="98" rx="4" data-page-node-id="B7NyVOBfw1TLwBj8n41HkM"/>
+              <rect x="310" y="66" width="30" height="144" rx="4" data-page-node-id="9XfHKkqh0VdsLOrrmI45ZY"/>
+            </g>
+            <path d="M60 60 h290" stroke="#C1763A" stroke-width="1" opacity=".3" stroke-dasharray="4 5" data-page-node-id="reVHvXKvhkLeReVQXYgcb0"/>
+          </svg>
+          <span class="tag" data-page-node-id="a4rffofYP3wDFwglf47gU8">AI / Tooling</span>
+        </div>
+        <div class="card-body" data-page-node-id="FwMmoZLXhV7hmbcvEplwPD">
+          <h3 data-page-node-id="TFLCfwOJw3ka1V2H3t4jIY">AI 日报仪表盘</h3>
+          <p data-page-node-id="7YTGEow1Y0bAzFnXwGZFlz">
+            纯前端单文件情报看板：HTML / CSS / JS 三件套、零外部依赖、响应式布局。
+            每日自动聚合 AI 领域热榜信息并可视化，作为选题与投放决策的信息源。
+          </p>
+          <div class="stack" data-page-node-id="UnJtm5Qd22tooU5C4H1AdN"><i data-page-node-id="YUVDB4cVyJLhadIwWuzFhP">单文件</i><i data-page-node-id="ML5WUXSQ8oEDCf8vLXC1RE">零依赖</i><i data-page-node-id="hsQhZpt4bOB8CVyDOprxtS">响应式</i><i data-page-node-id="IE57AvzlDec7PHalFcAFlr">数据可视化</i></div>
+          <div class="metrics" data-page-node-id="f6SExMPxnC7UvNg33hlOfV">
+            <div class="metric" data-page-node-id="A5nYSk7LpcPAzbpVox8Cv6"><b data-page-node-id="VnqXO3BOZgtzCzz8XX5xs8">0</b><span data-page-node-id="MlohwbErAKAxIp8fOYUuLr">外部依赖</span></div>
+            <div class="metric" data-page-node-id="2tb01GB4g3t4qjbNaLmAxB"><b data-page-node-id="Jb0XI0qSp92LOAtWTGOXxY">每日</b><span data-page-node-id="rqHKMOVA7PFqsFDQ311rQP">自动更新</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 项目 6 (宽卡) -->
+      <article class="card featured reveal" data-page-node-id="sIiOtLbVsG7vGFSM3Hunft">
+        <div class="thumb" style="--c1:#E9EEF1;--c2:#CBD8DE" data-page-node-id="X63AJjkfhLgRwdGH7C2odp">
+          <svg viewBox="0 0 840 360" fill="none" data-page-node-id="DzayYPoDJpLjARSxlQQGjA">
+            <g stroke="#2F4F5C" stroke-width="1.1" opacity=".45" data-page-node-id="seUuPoM4e2HfZ5lDbaukaX">
+              <path d="M200 180 L330 110 M200 180 L330 250 M330 110 L470 70 M330 110 L470 180 M330 250 L470 180 M330 250 L470 300 M470 70 L610 130 M470 180 L610 130 M470 300 L610 250 M200 180 L120 250" data-page-node-id="bliDNDG8FjL9ksoNxhWB6H"/>
+            </g>
+            <g fill="#2F4F5C" data-page-node-id="AqFHO8VzfizVpEcTGyDHZv">
+              <circle cx="200" cy="180" r="13" opacity=".85" data-page-node-id="XtgF47pYB8vRxOnjSvzb2N"/>
+              <circle cx="330" cy="110" r="9" opacity=".6" data-page-node-id="wkmPEIibjuBKyDk6CDECO2"/>
+              <circle cx="330" cy="250" r="9" opacity=".6" data-page-node-id="i5LEurfomAW2cH4HED3KuL"/>
+              <circle cx="470" cy="70" r="7" opacity=".5" data-page-node-id="nuzPz1NVmgzwQNvzhsTmpJ"/>
+              <circle cx="470" cy="180" r="11" opacity=".7" data-page-node-id="aPKj6eqzM8t5tAQvpMEeGK"/>
+              <circle cx="470" cy="300" r="7" opacity=".5" data-page-node-id="Eb0J2MgTAiTVF5tNRshiCB"/>
+              <circle cx="610" cy="130" r="7" opacity=".5" data-page-node-id="8pAQEcHJLvL7VSWzpcARQ9"/>
+              <circle cx="610" cy="250" r="7" opacity=".5" data-page-node-id="zErXK6giKVUPoNHFSjbYio"/>
+              <circle cx="120" cy="250" r="6" opacity=".5" data-page-node-id="0HO6kebIgh5wDtcERM8Gpo"/>
+            </g>
+          </svg>
+          <span class="tag" data-page-node-id="JWGRuRi7cKzAlLcQzl3Zl9">Revenue</span>
+        </div>
+        <div class="card-body" data-page-node-id="eRZhozJ9Q6G4XfA8VcKB6l">
+          <h3 data-page-node-id="taTA62DzFu3ftxca1YsxFZ">AI 知识赋能 · 私域转化</h3>
+          <p data-page-node-id="rTHKvGFgW5pPYdDxvjMHm1">
+            副业 AI 方向的知识付费与私域转化项目。用 AI 内容流水线把生产成本压到极低，
+            通过社群与私域承接完成转化闭环，跑通「内容获客 → 私域沉淀 → 付费转化」的完整链路。
+          </p>
+          <div class="stack" data-page-node-id="bBDJ7J9gpZVnhgxPA6Hcop"><i data-page-node-id="cON2DbvTlDpz1dOzaP8oyO">AI 内容流水线</i><i data-page-node-id="5DS7zKzKldzHrjmAszWH3v">私域运营</i><i data-page-node-id="ChaXdU7KiOhYeCKElj0Ywv">知识付费</i><i data-page-node-id="Zilz490HspEZFRlRPdPdS6">转化漏斗</i></div>
+          <div class="metrics" data-page-node-id="sndvClscDQMAeGlkGamw78">
+            <div class="metric" data-page-node-id="MOKDA9oCTWxBWP2PbEv9en"><b data-page-node-id="sUWxruT3cyGzsLBV0H5u53">1.9 万</b><span data-page-node-id="5nlAX2vzvNgVR5JtlB4XTV">累计用户</span></div>
+            <div class="metric" data-page-node-id="w7QIwEUPnWIbUT8UYPNC9E"><b data-page-node-id="svuM2wCOCMmH3P68FzuFzk">¥81 万</b><span data-page-node-id="GYQmSB2HRJQXqIeW9Q4sAA">项目流水</span></div>
+            <div class="metric" data-page-node-id="XTBmvjCvOrTs8tOP5dJA1D"><b data-page-node-id="sU5IaM91JMp0jfwIBO7XGo">¥20 万+</b><span data-page-node-id="eV5JATygnckxih7CTBZBDs">净利润</span></div>
+            <div class="metric" data-page-node-id="88VHmDXM5a8xFR3gr1dHRZ"><b data-page-node-id="FHml8sefiANeFFtCedhLWH">~25%</b><span data-page-node-id="WMur8eNWZ7YhjCPpe8tLGZ">净利率</span></div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= 经历 ================= -->
+<section class="section" id="path" style="padding-top:0" data-page-node-id="wOMQLal5HmaS6uvSr8dGKd">
+  <div class="wrap" data-page-node-id="ekgLKCHtvcRpubsMPXOWi2">
+    <div class="reveal" data-page-node-id="rSyHg2u6y0iNIFzjH7ONOl">
+      <div class="eyebrow" data-page-node-id="6lNE0WJROUGm1vBGoSscJh">Journey</div>
+      <h2 class="h2" data-page-node-id="7MPH74sXkPIA91rpoznFGc">一路怎么走过来的</h2>
+      <p class="lead" data-page-node-id="Ko6O15GiPKDdjvMtYX1Hdf">从渠道投放，到自建产品，再到 AI 提效。</p>
+    </div>
+
+    <div class="tl" data-page-node-id="UXWnjuWwsk3GJpRaML2Vyk">
+      <div class="tl-item reveal" data-page-node-id="qDWQMcDbwLI8DIgMUm2hhS">
+        <span class="tl-year" data-page-node-id="ZHOjJ76aVzAF0F8meFUu6k">2019 — 2020</span>
+        <h3 data-page-node-id="EMI9Dqi2mw2GUcFxOadzLB">切入数字娱乐赛道</h3>
+        <span class="org" data-page-node-id="UtMvxdVczuw1leU8eLMJwu">渠道投放与流量变现</span>
+        <p data-page-node-id="lCs5MufcB6Ce95jtMxiNgO">从短视频渠道投放起步，摸清数字娱乐类目的用户画像与转化路径，完成对行业链路的原始积累。</p>
+      </div>
+      <div class="tl-item reveal" data-page-node-id="KJViJBd0GNvayVt37Cj2H8">
+        <span class="tl-year" data-page-node-id="TRLJvoArqTg9LRBHV4Dkck">2021</span>
+        <h3 data-page-node-id="IEUASjBe3OghdzV4La5Wrq">九号电玩城上线</h3>
+        <span class="org" data-page-node-id="DStE4gxgwI7O2lXAX3xYgl">昱燊网络科技 · 创始人</span>
+        <p data-page-node-id="qZ41a5eh5or7neHKUnvivW">确立「纯绿色」定位，搭建推币机 / 街机 / 娃娃机产品矩阵，自建 H5 与小程序端，完成八大核心区域的渠道铺设。</p>
+      </div>
+      <div class="tl-item reveal" data-page-node-id="jOxwYLcIOp8mzaemjnhveS">
+        <span class="tl-year" data-page-node-id="5gkTOZahCQDU2MIZ1GyYGX">2022</span>
+        <h3 data-page-node-id="YNJl2y6yhXv7szdO17XNJP">七度矩阵成型</h3>
+        <span class="org" data-page-node-id="Z2wkY3HeyKx3RKdB7YN1fc">产品矩阵扩张</span>
+        <p data-page-node-id="cycRv72wEdBpxqTx1oMywL">推出七度攻略小程序与七度推推，形成「内容获客 → 工具承接 → 主站转化」的三角结构，降低单一渠道依赖。</p>
+      </div>
+      <div class="tl-item reveal" data-page-node-id="fWqTD0Nxsh6XfZL9kcTKLN">
+        <span class="tl-year" data-page-node-id="Zxro2dClZtiCbKp0IjE44w">2023</span>
+        <h3 data-page-node-id="eHCblQkpWahtOnMLmToCI5">AI 转型与副业跑通</h3>
+        <span class="org" data-page-node-id="HY9ZksUhFcJtJ6vIvnGpR0">AI 知识赋能项目</span>
+        <p data-page-node-id="rHBltpyRIXECPai9BHMoDa">把 AI 引入内容生产全流程，跑出 1.9 万用户 / 81 万流水 / 20 万+ 净利的副业盘子，验证 AI 提效的商业可行性。</p>
+      </div>
+      <div class="tl-item reveal" data-page-node-id="L7DB16Oen5QefUmhOWP2ge">
+        <span class="tl-year" data-page-node-id="JZXr7eSJ99IrzDbSqAuKHP">2024 — 2025</span>
+        <h3 data-page-node-id="FaOXKtpkPwtzl9kX5A396p">微信生态深耕 + 工具链沉淀</h3>
+        <span class="org" data-page-node-id="5WoG5GZ96D8cHRHY8T97Ed">公众号矩阵 / 小程序 / 自动化</span>
+        <p data-page-node-id="Tzdyuz4zqWeWku7WN1ZoJn">重建公众号矩阵，串联视频号、私域与社群；同步把 yt-dlp、内容生成器、AI 日报仪表盘封装为可复用工具链。</p>
+      </div>
+      <div class="tl-item reveal" data-page-node-id="VDGbgf8ODCc52Vpt2cBjPl">
+        <span class="tl-year" data-page-node-id="FKTKoTO9sVpooDGH9E5dCq">2026 — 至今</span>
+        <h3 data-page-node-id="KlknZzaYSmCcMiJVfpyxFr">娃娃机产品迭代 + GEO 布局</h3>
+        <span class="org" data-page-node-id="lwxWOgT8YL3vPbky0sh9F6">进行中</span>
+        <p data-page-node-id="FyQEvKrCzOg2Jd655OlwVn">推进小程序娃娃机的服务端与资源加载优化；研究 GEO（生成式引擎优化），提前卡位 AI 搜索时代的品牌内容分发。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 能力 ================= -->
+<section class="section" id="skills" style="padding-top:0" data-page-node-id="weX31POCoMDoDw90fTsSie">
+  <div class="wrap" data-page-node-id="48jbNnhDR2pBkOWX1sPuIF">
+    <div class="reveal" data-page-node-id="ri8K8Vp1UAInDskPE16KHE">
+      <div class="eyebrow" data-page-node-id="9NOWBABo9ZkOOyW17RCzyE">Capabilities</div>
+      <h2 class="h2" data-page-node-id="nyhRWWWmWSmMCdMPFI8DJt">擅长什么</h2>
+      <p class="lead" data-page-node-id="ONDbDAO2maPPOTpJ962euG">不是「都懂一点」，是在这几个方向上真能扛结果。</p>
+    </div>
+
+    <div class="skills-grid" data-page-node-id="s8vUZYX68MyuEiBRKZppt9">
+      <div class="reveal" data-page-node-id="4cEhgjWGqoqtAO0K19rxi6">
+        <div class="skill-top" data-page-node-id="IxwMSjCq7zgDAHRMTBQNBR"><span data-page-node-id="s88UrBzS6tRwCeY4l971YE">数字娱乐品牌运营</span><em data-page-node-id="AHIbcx6ZZ95ZSgY5FMI71U">95%</em></div>
+        <div class="bar" data-page-node-id="tOwWMG0PDPER9YxRNQyuDq"><i data-w="95" data-page-node-id="fFTpeh1zYkoN0eCb2TSCJS"></i></div>
+      </div>
+      <div class="reveal" data-page-node-id="boSztqApfHt9K1zAZYkFw3">
+        <div class="skill-top" data-page-node-id="QvlWmTjgy24nFcHpwU2A4r"><span data-page-node-id="nTbKMcIXSGKjQVdtGYVWFF">微信生态增长</span><em data-page-node-id="ZJmKClNT7NnRxwUKbEKTDo">90%</em></div>
+        <div class="bar" data-page-node-id="hMQZbt922vEVpP6NBBAdCA"><i data-w="90" data-page-node-id="EH16QSGOl1nFx1fUGbOJ4i"></i></div>
+      </div>
+      <div class="reveal" data-page-node-id="YLzFYvPcN4bWPiwLkg7BvN">
+        <div class="skill-top" data-page-node-id="NHtOoZ5iM9Eg2SSxNDGiBI"><span data-page-node-id="L8HYTmouG59NvvkAMKxAW2">私域 / 社群转化</span><em data-page-node-id="b5NZrFYM2XLFNlAvPgmJVe">88%</em></div>
+        <div class="bar" data-page-node-id="loB7uzL677lYWwjO9EjFoA"><i data-w="88" data-page-node-id="nDLXro4UGUS4xRlOciT6Mo"></i></div>
+      </div>
+      <div class="reveal" data-page-node-id="bbEvJgGgb039xAXdquFPXG">
+        <div class="skill-top" data-page-node-id="nI9xSYUjL9vHDKH5eQIkRn"><span data-page-node-id="rRRtRAuWGw8XciwgusFVOD">小程序 &amp; H5 产品</span><em data-page-node-id="C93YrAZHHp6gF5TqNP00tY">80%</em></div>
+        <div class="bar" data-page-node-id="qSt4Z6j2v4OF0Pg1H4PXJ7"><i data-w="80" data-page-node-id="ozanzYPaCtYINr75LoP791"></i></div>
+      </div>
+      <div class="reveal" data-page-node-id="VkDhAl70ev7KPh2AN3BxGM">
+        <div class="skill-top" data-page-node-id="BB68BgtDDKlxMohHyRD7N0"><span data-page-node-id="PPPhmEb5h1yolykjxSqRPl">AI 工具链 / 自动化</span><em data-page-node-id="0x5GAdB9UsIpwNWi6WUrcD">85%</em></div>
+        <div class="bar" data-page-node-id="VAwbPkiLUo2xRqX7tcPBh2"><i data-w="85" data-page-node-id="WhRf6rffgWDZjI0eAhadiC"></i></div>
+      </div>
+      <div class="reveal" data-page-node-id="oQdfrLN8ADquGFnK7BtKu9">
+        <div class="skill-top" data-page-node-id="BOXrhoETY0M7SY5onqH57P"><span data-page-node-id="UUYDXslrHMjaZhdRpqxtw6">内容矩阵与投放</span><em data-page-node-id="uwJnFldWCKkFAXQ1GRCB50">82%</em></div>
+        <div class="bar" data-page-node-id="Sgl0nV741D9Axenl17BbSx"><i data-w="82" data-page-node-id="qWpACZaOHTCNc3JvQ96AB7"></i></div>
+      </div>
+    </div>
+
+    <div class="tools reveal" data-page-node-id="lwBtMle49OyYMDmmDUGWXF">
+      <i data-page-node-id="POIwL1vMp9upP6JWpb0qQ9">微信公众号 / 视频号</i><i data-page-node-id="VB4w2dTJXJ7WfLvaJxLUzO">小程序开发</i><i data-page-node-id="0m31jDMgT7b5jEF0izv4e9">私域 SOP</i><i data-page-node-id="0CZdBkoT09v67SoWjyQmko">抖音</i><i data-page-node-id="0ZmmrZUFcebs4FU2GAZfhb">小红书</i>
+      <i data-page-node-id="F0oymWkPbCHYwvvq2ruCXV">快手</i><i data-page-node-id="nWzlWujmaNcA1GDSJFEPrA">B 站</i><i data-page-node-id="UKMoVEUHDXkkj64SZeqlOS">闲鱼</i><i data-page-node-id="Iw8SHbg2XpApu6GExEP3IN">HTML / CSS / JS</i><i data-page-node-id="5UWJmZV14jLBbq2sAUjWsa">腾讯云 / CDN</i>
+      <i data-page-node-id="tSxrMueOq6hEJUZ6XrB4HT">AI 内容生成</i><i data-page-node-id="Ytv0GIYnbCcesAUFzmYKXR">自动化工作流</i><i data-page-node-id="Yd43gHeCO7qDTmUlf2XoNN">GEO</i><i data-page-node-id="yD1KukJEgWNvSoqDUKe5J5">数据分析</i>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 联系 ================= -->
+<section class="section contact" id="contact" data-page-node-id="I5K6YYylPqTuMWyL8rWDYu">
+  <div class="wrap" data-page-node-id="kBv0X1R8dkIZPodmrNAlZh">
+    <div class="reveal" data-page-node-id="Kken0IYXNfmUTJW89NT1o6">
+      <div class="eyebrow" data-page-node-id="aAuQ9azbKk88CBMRdg83bM">Contact</div>
+      <h2 class="h2" data-page-node-id="Ow6Rcd1OLEnhgAVnw1fn52">聊聊？</h2>
+      <p class="lead" data-page-node-id="Qf4AyNMhlQQ5HQDYlCYxgd">数字娱乐、私域增长、AI 提效——这三个方向的话题我都接。</p>
+    </div>
+    <div class="contact-grid" data-page-node-id="TqkfPpUzjpDyyhGosVFg5j">
+      <a class="c-card reveal" href="mailto:273542025@qq.com" data-page-node-id="zfFjBB3QFDiViQPkqFaULt">
+        <small data-page-node-id="l9DZWxZYFLW7HVLLUfy01W">Email</small><b data-page-node-id="jw1Cd3uDFKCa0Fm0asBGK9">273542025@qq.com</b>
+      </a>
+      <a class="c-card reveal" href="tel:13360514157" data-page-node-id="x3WR6ZtttjdNZ2EqHmmLTe">
+        <small data-page-node-id="Hc97gceIbpdDQbFgqhEN18">Phone / WeChat</small><b data-page-node-id="mKT1i14hNf0xctBi8i9fAb">133 6051 4157</b>
+      </a>
+      <a class="c-card reveal" href="https://yushenai.net" target="_blank" rel="noopener" data-page-node-id="Ye0B2qOE4nu5B6Sm39SH8i">
+        <small data-page-node-id="EXHhH3SciZRgRXPBjc5UyQ">Website</small><b data-page-node-id="moaCleUkWwbutXH41DdeO4">yushenai.net</b>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer data-page-node-id="zEjtxJFWcWeW7HXMNtw8af">
+  <div class="wrap" data-page-node-id="erOilSwZHik42EkfeOD2C2">
+    <p data-page-node-id="0Vev6FEAzbTPEI7HQgRx2n">© 2026 墨渊 · 昱燊网络科技 &nbsp;|&nbsp; 本页为个人作品集，数据截至 2026 年 9 月</p>
+    <a href="#top" class="top" data-page-node-id="wEqFLcM2QGiRJpbWWqfEQC">回到顶部 ↑</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 主题 ---------- */
+  var root = document.documentElement;
+  var btn  = document.getElementById('themeBtn');
+  var sun  = document.getElementById('icoSun');
+  var moon = document.getElementById('icoMoon');
+
+  function paint(theme){
+    root.setAttribute('data-theme', theme);
+    var dark = theme === 'dark';
+    if (sun)  sun.style.display  = dark ? 'none' : '';
+    if (moon) moon.style.display = dark ? '' : 'none';
+  }
+
+  var saved = null;
+  try { saved = localStorage.getItem('portfolio-theme'); } catch(e){}
+  if (saved) {
+    paint(saved);
+  } else {
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    paint(prefersDark ? 'dark' : 'light');
+  }
+
+  btn && btn.addEventListener('click', function(){
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    paint(next);
+    try { localStorage.setItem('portfolio-theme', next); } catch(e){}
+  });
+
+  /* ---------- 打印 ---------- */
+  var pBtn = document.getElementById('printBtn');
+  pBtn && pBtn.addEventListener('click', function(){ window.print(); });
+
+  /* ---------- 移动菜单 ---------- */
+  var burger = document.getElementById('burger');
+  var sheet  = document.getElementById('sheet');
+  function closeSheet(){ sheet && sheet.classList.remove('open'); }
+  burger && burger.addEventListener('click', function(){
+    sheet.classList.toggle('open');
+  });
+  document.querySelectorAll('[data-link]').forEach(function(a){
+    a.addEventListener('click', closeSheet);
+  });
+
+  /* ---------- 滚动：进度条 + 导航态 + 高亮 ---------- */
+  var nav = document.getElementById('nav');
+  var bar = document.getElementById('progress');
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav ul a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var ticking = false;
+
+  function onScroll(){
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    if (bar) bar.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+    if (nav) nav.classList.toggle('stuck', y > 24);
+
+    var idx = -1;
+    for (var i = 0; i < sections.length; i++){
+      var s = sections[i];
+      if (s && s.getBoundingClientRect().top <= 140) idx = i;
+    }
+    links.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if (!ticking){ ticking = true; window.requestAnimationFrame(onScroll); }
+  }, {passive:true});
+  onScroll();
+
+  /* ---------- 滚动淡入 ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold: 0.12, rootMargin: '0px 0px -8% 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- 能力条动画 ---------- */
+  var bars = document.querySelectorAll('.bar i');
+  function fillBars(){
+    bars.forEach(function(b){
+      if (b.dataset.filled) return;
+      b.dataset.filled = '1';
+      b.style.width = (b.getAttribute('data-w') || 0) + '%';
+    });
+  }
+  if ('IntersectionObserver' in window){
+    var bo = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ fillBars(); bo.disconnect(); }
+      });
+    }, {threshold: 0.3});
+    var sg = document.querySelector('.skills-grid');
+    sg && bo.observe(sg);
+  } else {
+    fillBars();
+  }
+})();
+</script>
+</body>
+</html>
