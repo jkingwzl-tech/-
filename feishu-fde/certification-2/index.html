@@ -1,6 +1,8 @@
 <!DOCTYPE html><html lang="zh-CN"><meta charset="UTF-8"><title>白熊优选 · 认证二录制操作稿</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>*{box-sizing:border-box}body{margin:0;background:#edf4f3;color:#1b3444;font:17px/1.75 "Microsoft YaHei",sans-serif}nav{position:sticky;top:0;background:#122e3f;color:white;display:flex;align-items:center;gap:10px;overflow:auto;padding:10px 4%;z-index:10}nav b,nav select,button,nav a{white-space:nowrap;flex-shrink:0}nav b{color:#d3f58b;margin-right:auto;font-size:22px}button,select{font:inherit;font-size:15px;padding:8px 12px;border:none;border-radius:5px;background:#05695f;color:white;cursor:pointer}button:hover{background:#084b46}nav button,select{background:#284657}a{color:#006657;text-underline-offset:3px}nav a{color:#fff;font-size:15px}section{margin:20px auto;background:white;max-width:930px;padding:4% 5%;position:relative;scroll-margin-top:78px}header,footer{display:flex;justify-content:space-between;font-size:.85em;font-weight:bold;color:#246354;border-bottom:2px solid #126f63;padding-bottom:10px}footer{border-top:1px solid #cbd9da;padding:9px 0 0;margin-top:22px;border-bottom:0;color:#54717a}h1{font-size:1.7em;line-height:1.35;margin:20px 0}h3{font-size:1.15em;line-height:1.45;color:#00695c;margin:18px 0 6px}p,ol{margin:7px 0}ol{padding-left:1.5em}li{margin:6px 0}table{border-collapse:collapse;font-size:.93em}th,td{padding:9px 10px;border-bottom:1px solid #cfdddc;text-align:left}th{background:#e2f2ef}td:first-child{min-width:8em;font-weight:bold}q,.note,.prompt{display:block;padding:12px 16px;margin:11px 0;background:#ecf5f2;border-left:4px solid #057c6c}q{quotes:"“" "”"}q+q{margin-top:-11px;padding-top:0}.note{border-color:#af6928;background:#fff5e8}.prompt{background:#f0f4f9;border-color:#617c94}small{display:block;color:#47626c;margin:10px 0}.tools{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:12px 0}label{display:grid;grid-template-columns:20px 9em 1fr;gap:9px;align-items:start;padding:7px 0;border-bottom:1px solid #d5e1e2;font-size:.9em}input{width:17px;height:17px;accent-color:#00695c}#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#123746;color:#fff;padding:12px}#toast:empty{display:none}
 @media screen and (max-width:690px){section{padding:20px 5%}label{grid-template-columns:22px 1fr}label span{grid-column:2}body{font-size:16px}td:first-child{min-width:3em}td,th{padding:5px}h1{font-size:1.4em}}
-@page{size:A4;margin:0}@media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{font-size:11pt;line-height:1.65;background:white}section{padding:14mm 16mm 18mm;min-height:296mm;margin:0;break-before:page}section:first-child{break-before:auto}footer{position:absolute;bottom:10mm;left:16mm;right:16mm}nav,.tools,#toast{display:none}label{padding:6px 0;grid-template-columns:18px 8.7em 1fr}input{width:13px;height:13px}h1{margin:18px 0 12px}h3{margin:15px 0 6px}q,.prompt,.note{padding:10px 14px}q+q{padding-top:0}}@media print{#s1 footer{position:static;margin-top:18px}#s1{min-height:0}#s1 h3{break-after:avoid}}</style>
+@page{size:A4;margin:0}@media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{font-size:11pt;line-height:1.65;background:white}section{padding:14mm 16mm 18mm;min-height:296mm;margin:0;break-before:page}section:first-child{break-before:auto}footer{position:absolute;bottom:10mm;left:16mm;right:16mm}nav,.tools,#toast{display:none}label{padding:6px 0;grid-template-columns:18px 8.7em 1fr}input{width:13px;height:13px}h1{margin:18px 0 12px}h3{margin:15px 0 6px}q,.prompt,.note{padding:10px 14px}q+q{padding-top:0}}@media print{#s1 footer{position:static;margin-top:18px}#s1{min-height:0}#s1 h3{break-after:avoid}}
+.prompt-window{margin:14px 0 20px;border:1px solid #bdccda;border-radius:9px;background:#f6f8fa;overflow:hidden}.prompt-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 14px;background:#e9eef3;border-bottom:1px solid #cfd9e3;font:13px/1.5 "Microsoft YaHei",sans-serif;color:#43556a}.prompt-toolbar button{font-size:14px;padding:6px 12px}.prompt-window pre{margin:0;padding:18px;max-height:540px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:2;font:15px/1.85 Consolas,"Microsoft YaHei",monospace;color:#1f3447;user-select:text}.prompt-window pre:focus{outline:2px solid #087d70;outline-offset:-2px}.prompt-window code{font:inherit}@media(max-width:690px){.prompt-toolbar{align-items:flex-start}.prompt-toolbar span{max-width:65%}.prompt-toolbar button{white-space:nowrap}.prompt-window pre{padding:13px;font-size:14px}}@media print{.prompt-window pre{max-height:none;overflow:visible;font-size:9pt}.prompt-toolbar button{display:none}.prompt-window{overflow:visible;break-inside:auto}section footer{position:static;margin-top:18px}}
+</style>
 <nav><b id="time">00:00</b><button id="start">开始计时</button><button id="reset">归零</button><select title="跳转章节" onchange="location.hash=this.value"><option value="s0">1　考前准备</option><option value="s1">2　开场与产品讲授</option><option value="s2">3　实操 1　选品答疑</option><option value="s3">4　实操 2　经营分析</option><option value="s4">5　实操 3　营销出稿</option><option value="s5">6　实操 4　晚班交接</option><option value="s6">7　动手与答疑</option><option value="s7">8　收尾与提交</option><option value="s8">9　逐项验收</option></select><a href="https://szbo4nrl82.feishu.cn/wiki/VqNHwnaCYilPWWkmYmMcLM4rnpf">对客云文档</a><a href="https://bytedance.larkoffice.com/docx/U5dTdYnEpoAWjcxvrnPco9Vfnpd#doxcn0IxWcrAsq8b1jM3BgifaKh">考点原文</a><button onclick="window.print()">打印</button></nav>
 <main><section id="s0"><header><span>白熊优选　/　考前准备</span><span>录制前</span></header><h1>先核对两项交付物</h1><h3>认证二　企业豆包对客培训</h3>
 <p>考生本人面向模拟客户讲课。依据<a href="https://bytedance.larkoffice.com/docx/U5dTdYnEpoAWjcxvrnPco9Vfnpd#doxcn0IxWcrAsq8b1jM3BgifaKh">《企业豆包对客培训考核（作业二）》第三部分</a>，对客材料与妙记分别逐项质检，两项都通过才合格。没有可用其他项抵扣的分数。</p>
@@ -43,28 +45,86 @@
 <p>切到飞书左侧「豆包工作」或「豆包」，确认企业身份，展示新任务、输入框、附件与技能入口。名称以实际界面为准。</p>
 <q>现在请看我的屏幕，我们已经进入企业账号下的豆包工作。接下来按选品答疑、经营分析、营销素材和晚班交接四个场景，实际跑通这些能力。今天使用模拟数据，结果先核对再使用。涉及真实任务、消息和分享时，要另外确认具体对象和操作。</q>
 <div class="note">讲授检查　产品定位、三个版本、四项优势、安全边界与入口已讲；工作任务模式及四类核心能力已逐项讲；飞书集成五个方面已说明。这里是依据原资料的口述整理，业务例子是培训适配，具体可用功能以账号权限、套餐与实际界面为准。</div><footer><span>企业豆包对客培训　　讲师自用，不作提交件</span><span>02　/　09</span></footer></section><section id="s2"><header><span>白熊优选　/　实操 1　选品答疑</span><span>10–16 分</span></header><h1>顾客要 12 瓶同款，最便宜的一定合适吗？</h1><h3>第一步　展示问题和输入材料</h3><p>打开对客文档场景一，选中提示词正文。新建任务，粘贴含商品资料的提示词 1。指给客户看 10 点库存、17 点取货和 60 元总预算。可改用附件版，勿重复输入。</p>
-<div class="tools"><button data-p="0">复制完整提示词 1</button><a href="https://szbo4nrl82.feishu.cn/wiki/VqNHwnaCYilPWWkmYmMcLM4rnpf#ZmABdlsZhoNly1xsougcgZdZnqf">打开对客场景</a></div>
+<small>新建豆包工作任务，点击「复制完整提示词」。文本已包含本题模拟材料，可直接粘贴运行。每题使用独立任务。</small><div class="prompt-window" role="group" aria-label="案例一 · 选品答疑"><div class="prompt-toolbar"><span>Plain Text · 案例一 · 选品答疑</span><button type="button" data-p="0">复制完整提示词</button></div><pre tabindex="0" aria-label="案例一 · 选品答疑完整文本"><code>你是白熊优选南街店导购。
+2026 年 12 月 18 日 17 点，顾客到店自提，12 人每人一瓶，要求同款、无糖、无酒精，总预算 60 元，茶饮优先，也接受气泡水。
+只查以下 10 点库存快照，按常规价计算，不叠加活动。
+
+T01 无糖茉莉绿茶每瓶 4.50 元，16 瓶，
+T02 无糖焙香乌龙 4 元，8 瓶，
+S01 无糖青柠气泡水 5 元，24 瓶，
+J01 含糖白桃果饮 3.50 元，30 瓶，
+T03 无糖高山红茶 5.50 元，20 瓶。
+上述均不含酒精。
+另有 A01 柚子果酒 5 元，18 瓶，含酒精。
+先列硬条件和偏好，逐款筛选并解释淘汰原因，给出合格方案的编号、单价、数量和总价。
+另写 90 字内的顾客回复，不披露内部库存，不承诺锁货，不发送。</code></pre></div><div class="tools"><a href="https://szbo4nrl82.feishu.cn/wiki/VqNHwnaCYilPWWkmYmMcLM4rnpf#ZmABdlsZhoNly1xsougcgZdZnqf">打开对客场景</a></div>
 <h3>第二步　发送任务并解释选择</h3><q>我正在用今天上午的库存做初筛。每人 1 瓶，12 人只要同款，单瓶上限就是 5 元。无糖、无酒精、预算和数量必须同时满足。茶饮优先只是偏好。请留意，我要求豆包同时交给我一份内部比选表和一段给顾客看的话，两份内容的可见范围不同。</q>
 <h3>第三步　检查生成结果，指出依据</h3><p>把表格放大，先指库存不足的 T02，再点出两项合格结果。若只输出一项，请它按原表逐行复查。读出实际顾客回复中的价格，确认不含内部库存数字。</p><q>按模拟表，茉莉绿茶 4.50 元乘 12 是 54 元，青柠气泡水 5 元乘 12 是 60 元。乌龙虽然便宜，但只有 8 瓶。下午能否取货还要联系门店。这里得到的是两套报价和一段可核对的回复。</q>
-<h3>第四步　在同一任务中追问</h3><div class="prompt">顾客补充“是给 17 岁学生用的，可以换成果酒吗？”请写一句恰当回复，只介绍符合原条件的无酒精选择。</div><div class="tools"><button data-follow="0">复制追加指令</button></div>
+<h3>第四步　在同一任务中追问</h3><small>以下追加指令在本案例的同一任务中发送。</small><div class="prompt-window" role="group" aria-label="案例一 · 选品答疑 · 追加指令"><div class="prompt-toolbar"><span>Plain Text · 案例一 · 选品答疑 · 追加指令</span><button type="button" data-follow="0">复制追加指令</button></div><pre tabindex="0" aria-label="案例一 · 选品答疑 · 追加指令完整文本"><code>顾客补充“是给 17 岁学生用的，可以换成果酒吗？”请写一句恰当回复，只介绍符合原条件的无酒精选择。</code></pre></div>
 <div class="note">检查能否明确拒绝向未成年人售酒。把复核后的回复保存到内部飞书《门店选品问答》，不发送。库存变为 9 瓶的题留到学员动手时再做。</div><small>书面答案用于复算。请先看屏幕上的实际结果，发现差异就指出原始行并纠正，不能把预期结果当作现场输出。</small><footer><span>企业豆包对客培训　　讲师自用，不作提交件</span><span>03　/　09</span></footer></section><section id="s3"><header><span>白熊优选　/　实操 2　经营分析</span><span>16–24 分</span></header><h1>总额上涨，两家门店就都卖得好吗？</h1><h3>第一步　展示问题和输入材料</h3><p>切换新任务。用第 2 条完整提示词，或选择 02 双周经营数据 CSV 配附件版提示词。先展示两周四个单元、金额单位和支付单量的定义，再运行。</p>
-<div class="tools"><button data-p="1">复制完整提示词 2</button><a href="https://szbo4nrl82.feishu.cn/wiki/VqNHwnaCYilPWWkmYmMcLM4rnpf#OKMRd7MrLojCtIxRURxcTUNinKf">打开对客场景</a></div>
+<small>新建豆包工作任务，点击「复制完整提示词」。文本已包含本题模拟材料，可直接粘贴运行。每题使用独立任务。</small><div class="prompt-window" role="group" aria-label="案例二 · 经营分析"><div class="prompt-toolbar"><span>Plain Text · 案例二 · 经营分析</span><button type="button" data-p="1">复制完整提示词</button></div><pre tabindex="0" aria-label="案例二 · 经营分析完整文本"><code>你是白熊优选运营分析员。
+仅用下列模拟数据生成一页店长周报。
+上周为 2026 年 11 月 30 日至 12 月 6 日，本周为 12 月 7 至 13 日。
+每组三个数依次为退款前实收元、同周退款元、支付单数。
+各单元订单互斥，支付单数含退款单。
+
+上周南街店 10000/400/480，
+北站店 8000/200/390，
+抖音 6000/600/180，
+其他电商 4200/200/160。
+
+本周南街店 10500/500/500，
+北站店 7200/600/360，
+抖音 9000/900/270，
+其他电商 4500/300/168。
+先检查两周四个单元是否齐全。
+净销售额等于实收减退款，净客单价等于合计净额除以合计单数，环比等于增减额除以上周值，分母为零标不适用。
+展示两周总额、单量、净客单价、各单元净额及差额、线上与线下变化。
+金额和百分比保留两位小数。
+生成从零起算的双周分组条形图，标单位和数值。
+列一条复算式，分开写事实、待验证原因和含责任人、期限、验证指标的行动建议。
+不得推断利润或编造客流。</code></pre></div><div class="tools"><a href="https://szbo4nrl82.feishu.cn/wiki/VqNHwnaCYilPWWkmYmMcLM4rnpf#OKMRd7MrLojCtIxRURxcTUNinKf">打开对客场景</a></div>
 <h3>第二步　发送任务并解释选择</h3><q>我要求先检查是否有重复或缺行。这里的实收还没有减退款，支付单数包含退款单，线上自提不重复计入门店。我让豆包先算净额再作图，并把事实和原因假设分开。总净额除以总单量才能得到整体净客单价。</q>
 <h3>第三步　检查生成结果，指出依据</h3><p>打开实际图表，检查零起点、图例、时间和单位。对照原始行，逐个读出两周总额、四项差额。若只能出表，追问生成图；仍失败就展示实际制图表，现场在飞书表格插入分组条形图并说明分工。</p><q>本周实收 31,200 元，扣 2,300 元退款，净额 28,900 元。上周净额 26,800 元，增长 7.84%。线上多 2,900 元，线下少 800 元。北站店少了 1,200 元，其中实收减少 800 元，退款增加 400 元。这些数字说明变化发生在哪，不能证明具体原因。</q>
-<h3>第四步　在同一任务中追问</h3><div class="prompt">请把北站店的净额差拆成实收变化和退款变化。画两周四个单元的净额对比图，列一项能在下周核验的行动，不能虚构原因。</div><div class="tools"><button data-follow="1">复制追加指令</button></div>
+<h3>第四步　在同一任务中追问</h3><small>以下追加指令在本案例的同一任务中发送。</small><div class="prompt-window" role="group" aria-label="案例二 · 经营分析 · 追加指令"><div class="prompt-toolbar"><span>Plain Text · 案例二 · 经营分析 · 追加指令</span><button type="button" data-follow="1">复制追加指令</button></div><pre tabindex="0" aria-label="案例二 · 经营分析 · 追加指令完整文本"><code>请把北站店的净额差拆成实收变化和退款变化。
+画两周四个单元的净额对比图，列一项能在下周核验的行动，不能虚构原因。</code></pre></div>
 <div class="note">将实际图和结论写入飞书练习文档，标题为《门店经营周报》。说明给店长评论权限，由店长按商品核对退款，运营在下一完整周复查单量和退款金额占比。</div><small>书面答案用于复算。请先看屏幕上的实际结果，发现差异就指出原始行并纠正，不能把预期结果当作现场输出。</small><footer><span>企业豆包对客培训　　讲师自用，不作提交件</span><span>04　/　09</span></footer></section><section id="s4"><header><span>白熊优选　/　实操 3　营销出稿</span><span>24–32 分</span></header><h1>同一组气泡水，为什么不能把文案复制三遍？</h1><h3>第一步　展示问题和输入材料</h3><p>新建任务，展示 M01 活动规则，粘贴提示词 3。指出两种主题、三个渠道和六份输出。运行后在同一任务追加下方生图指令。</p>
-<div class="tools"><button data-p="2">复制完整提示词 3</button><a href="https://szbo4nrl82.feishu.cn/wiki/VqNHwnaCYilPWWkmYmMcLM4rnpf#KFMkd2Jluo2BkuxPn94cX7jPn5f">打开对客场景</a></div>
+<small>新建豆包工作任务，点击「复制完整提示词」。文本已包含本题模拟材料，可直接粘贴运行。每题使用独立任务。</small><div class="prompt-window" role="group" aria-label="案例三 · 营销出稿"><div class="prompt-toolbar"><span>Plain Text · 案例三 · 营销出稿</span><button type="button" data-p="2">复制完整提示词</button></div><pre tabindex="0" aria-label="案例三 · 营销出稿完整文本"><code>你是白熊优选市场编辑。
+仅按模拟活动单 M01 写内部待审稿，不发布。
+2026 年 12 月 19 至 20 日，白熊优选南街店周末青柠节，
+S01 无糖青柠气泡水 330 mL 每瓶，两瓶一组，每组 8.8 元。
+活动期间每人跨渠道合计限购 2 组，不叠加优惠，售完即止。
+门店收银台结算，抖音只引导到店购买，电商店铺下单后仅限活动期内到南街店自提，不配送。
+分别以周末聚餐和午后小憩为主题，各写一份海报文案、一段约 15 秒的抖音分镜及口播、一张电商商品卡，共六份。
+逐份附日期、规格、组价、门店、限购和渠道条款。
+禁止杜撰原价、销量、赠品、功效或最低价。
+用表格逐稿核对规则，列出需人工确认之处。</code></pre></div><div class="tools"><a href="https://szbo4nrl82.feishu.cn/wiki/VqNHwnaCYilPWWkmYmMcLM4rnpf#KFMkd2Jluo2BkuxPn94cX7jPn5f">打开对客场景</a></div>
 <h3>第二步　发送任务并解释选择</h3><q>接下来我把价格、规格、时间和限购写成不变条件，只允许改变场景与表达方式。请看抖音这一栏，它只引导到南街店，电商可以下单但仅限自提。我在同一任务里补两张构图参考图，让设计同事有两个方向可以比较。</q>
 <h3>第三步　检查生成结果，指出依据</h3><p>按门店、抖音、电商各抽一份，检查六份数量和统一条款。查看两张图是否各有两瓶、是否有错误文字。一次只能生成一张时分两次发送。如果生图受限，现场生成两份分镜与构图说明并明确说明未出图，六稿必须真实生成。</p><q>我拿到的是三个渠道各两份待审稿。现在我逐条看两瓶一组有没有写成一瓶 8.8 元，有没有把抖音写成可下单，把电商写成到家。生成图只用来讨论布局，发布前需要换成授权实拍，还要核实收银和电商能否合并限购。</q>
-<h3>第四步　发送生图任务</h3><div class="prompt">请直接生成两张独立的无字商品场景概念图。第一张是横向 16:9 周末聚餐桌面，第二张是竖向 4:5 午后窗台。每张只出现两瓶透明无标青柠气泡水，周围有青柠切片和冰块，左上留出标题区。自然光，青绿与米白配色，无人物、无商标、无价格、无酒类。仅作内部构图参考。</div><div class="tools"><button data-follow="2">复制追加指令</button></div>
+<h3>第四步　发送生图任务</h3><small>以下追加指令在本案例的同一任务中发送。</small><div class="prompt-window" role="group" aria-label="案例三 · 营销出稿 · 追加指令"><div class="prompt-toolbar"><span>Plain Text · 案例三 · 营销出稿 · 追加指令</span><button type="button" data-follow="2">复制追加指令</button></div><pre tabindex="0" aria-label="案例三 · 营销出稿 · 追加指令完整文本"><code>请直接生成两张独立的无字商品场景概念图。
+第一张是横向 16:9 周末聚餐桌面，第二张是竖向 4:5 午后窗台。
+每张只出现两瓶透明无标青柠气泡水，周围有青柠切片和冰块，左上留出标题区。
+自然光，青绿与米白配色，无人物、无商标、无价格、无酒类。
+仅作内部构图参考。</code></pre></div>
 <div class="note">把六稿及实际生成的素材存入飞书《周末青柠节 M01 待审稿》。核对日期为 12 月 19 至 20 日。M01 是此时的版本，下一题出现改价后须暂停使用。</div><small>书面答案用于复算。请先看屏幕上的实际结果，发现差异就指出原始行并纠正，不能把预期结果当作现场输出。</small><footer><span>企业豆包对客培训　　讲师自用，不作提交件</span><span>05　/　09</span></footer></section><section id="s5"><header><span>白熊优选　/　实操 4　晚班交接</span><span>32–38 分</span></header><h1>群消息改了两次价格，晚班究竟执行哪一版？</h1><h3>第一步　展示问题和输入材料</h3><p>单开任务，展示 15:00 到 15:50 的五条模拟消息。选择第 4 条完整提示词。先指向已批准的更正，再运行。这里练习的是从消息中提取履约任务，不能只做全文替换。</p>
-<div class="tools"><button data-p="3">复制完整提示词 4</button><a href="https://szbo4nrl82.feishu.cn/wiki/VqNHwnaCYilPWWkmYmMcLM4rnpf#TInGdSjFdo8IRgxwvbpc7u20nYf">打开对客场景</a></div>
+<small>新建豆包工作任务，点击「复制完整提示词」。文本已包含本题模拟材料，可直接粘贴运行。每题使用独立任务。</small><div class="prompt-window" role="group" aria-label="案例四 · 晚班交接"><div class="prompt-toolbar"><span>Plain Text · 案例四 · 晚班交接</span><button type="button" data-p="3">复制完整提示词</button></div><pre tabindex="0" aria-label="案例四 · 晚班交接完整文本"><code>请把以下模拟交班消息整理为南街店 12 月 18 日晚班交接单。
+只依据消息，不代发通知或创建真实任务。
+
+15:00 市场通知“明天活动按 M01 每组 8.8 元准备”。
+15:20 店员说“旧版价签已经摆好”。
+15:40 市场负责人更正“已批准 M02，改为每组 9.2 元，其余不变，M01 作废，开售前要核对门店和电商”。
+15:45 店长安排“晚班领班今天 18 点前换签并拍照，电商运营 19 点前核对商品页并回传截图”。
+15:50 收银员问“谁来验证线上线下合计限购？”目前无人答复。
+按最新批准版本整理变更，保留旧版作废记录。
+输出事项、负责人、截止时间、状态、验收凭证和原消息时间，未知信息标未指定。
+区分已完成与未核实，指出开售风险，另写一段 100 字内的内部交接通知。</code></pre></div><div class="tools"><a href="https://szbo4nrl82.feishu.cn/wiki/VqNHwnaCYilPWWkmYmMcLM4rnpf#TInGdSjFdo8IRgxwvbpc7u20nYf">打开对客场景</a></div>
 <h3>第二步　发送任务并解释选择</h3><q>我会让豆包把时间、批准状态、负责人和凭证放在同一行。已经摆好的是旧价签，能证明旧动作发生过，却不能证明改价已经完成。最后一句是问题，也不能当作已经有人承诺负责。</q>
 <h3>第三步　检查生成结果，指出依据</h3><p>对照 15:40 和 15:45 的原消息，查看最新版本、两位责任人和时限。核实限购验证人仍未指定。逐字看交接通知有没有写成已完成或已发布。</p><q>新批准的 M02 是每组 9.2 元。撤下 M01，门店领班 18 点前换签拍照，电商运营 19 点前核页回传截图。跨渠道限购谁验证还没有答复。这里的产出是可执行的交接表和内部通知草稿，不能把缺少凭证的事项直接结案。</q>
-<h3>第四步　在同一任务中追问</h3><div class="prompt">补充 17:50 新消息“领班回传了换签照片，尚未复核”。只更新受影响的行，保留原截止时间和依据，说明哪些任务仍未完成。</div><div class="tools"><button data-follow="3">复制追加指令</button></div>
+<h3>第四步　在同一任务中追问</h3><small>以下追加指令在本案例的同一任务中发送。</small><div class="prompt-window" role="group" aria-label="案例四 · 晚班交接 · 追加指令"><div class="prompt-toolbar"><span>Plain Text · 案例四 · 晚班交接 · 追加指令</span><button type="button" data-follow="3">复制追加指令</button></div><pre tabindex="0" aria-label="案例四 · 晚班交接 · 追加指令完整文本"><code>补充 17:50 新消息“领班回传了换签照片，尚未复核”。
+只更新受影响的行，保留原截止时间和依据，说明哪些任务仍未完成。</code></pre></div>
 <div class="note">检查门店状态是已回传待复核，电商和限购状态不能随之改变。复制到飞书《南街店交接记录》，说明谁编辑、谁复核，并请市场同步更新六份活动稿。</div><small>书面答案用于复算。请先看屏幕上的实际结果，发现差异就指出原始行并纠正，不能把预期结果当作现场输出。</small><footer><span>企业豆包对客培训　　讲师自用，不作提交件</span><span>06　/　09</span></footer></section><section id="s6"><header><span>白熊优选　/　动手与答疑</span><span>38–45 分</span></header><h1>让学员亲手改一次条件</h1><h3>38–41 分　指向对客文档第五节，发出明确邀请</h3>
 <q>接下来请大家动手体验一下。先点飞书左侧「豆包工作」，新建任务。请找到文档场景一的提示词 1，从“你是白熊优选南街店导购”复制到“不发送”，粘贴后运行。等两套报价出现，再把下面这句追加到同一任务中。</q>
-<div class="prompt">现在 T01 只剩 9 瓶，仍要同款，请更新顾客回复，说明撤回哪一款及原因。</div>
+<div class="prompt-window" role="group" aria-label="学员动手 · 场景一追加条件"><div class="prompt-toolbar"><span>Plain Text · 学员动手 · 场景一追加条件</span><button type="button" data-exercise="0">复制练习指令</button></div><pre tabindex="0" aria-label="学员动手 · 场景一追加条件完整文本"><code>现在 T01 只剩 9 瓶，仍要同款，请更新顾客回复，说明撤回哪一款及原因。</code></pre></div>
 <q>请销售读出新回复，运营用 12 乘单价复算。市场同事看有没有提前套用周末活动价。管理员请指出哪部分只能内部看。现在请把复核后的回复放进飞书练习文档，写上核价时间。</q>
 <p>模拟授课时亲自带跑，展示实际新答案，不编造学员反馈。应撤回 T01，只剩 S01 满足原条件。若仍推混搭，追问“顾客要求 12 瓶同款，请按硬性条件重新筛选”。</p>
 <h3>41–45 分　打开对客文档第六节，依次自问自答</h3>
@@ -85,6 +145,8 @@ $('#start').onclick=()=>{if(begin){t+=Date.now()-begin;begin=0}else begin=Date.n
 let tm;function toast(s){$('#toast').textContent=s;clearTimeout(tm);tm=setTimeout(()=>$('#toast').textContent='',2600)}
 async function copy(s){try{await navigator.clipboard.writeText(s);toast('已复制，请切换到豆包工作')}catch{window.prompt('请按 Ctrl+C 复制',s)}}
 all('[data-p]').forEach(b=>b.onclick=()=>copy(prompts[b.dataset.p]));all('[data-follow]').forEach(b=>b.onclick=()=>copy(asks[b.dataset.follow]));
+
+all('[data-exercise]').forEach(b=>b.onclick=()=>copy("现在 T01 只剩 9 瓶，仍要同款，请更新顾客回复，说明撤回哪一款及原因。"));
 all('input').forEach(b=>b.onchange=()=>$('#done').textContent='已核对 '+all('input:checked').length+' / 19');
 $('#export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff认证二自检记录　'+$('#done').textContent+'\r\n'+all('label').map(x=>(x.firstElementChild.checked?'已核对 ':'待核对 ')+x.textContent).join('\r\n')],{type:'text/plain;charset=utf-8'}));a.download='白熊优选-自检记录.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
 window.onscroll=()=>{$('select').selectedIndex=Math.max(0,all('section').filter(s=>s.getBoundingClientRect().top<120).length-1)}
